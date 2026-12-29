@@ -628,7 +628,21 @@ Raw records — preserved when available</pre>
  <div class="card"><h2>04 · Real API Data Inspector & Provenance</h2><div class="grid" id="hubSourceCards"><div class="fieldcard">No API responses yet. Run a source search above.</div></div><h3 style="margin-top:15px">Selected raw API response</h3><pre class="hub-console" id="hubRaw">No source response selected.</pre></div>
  <div class="card"><h2>05 · Scientific Interpretation (Evidence-led)</h2><p class="hub-note">This built-in engine computes transparent quality checks and plain-language observations from fetched payloads. It is not represented as a generative AI model. A real LLM-assisted interpretation service needs a secure server-side endpoint and secret management; do not paste private API keys into a public static HTML file.</p><div class="row"><button class="btn primary" onclick="hubInterpret()">Interpret fetched evidence</button><button class="btn" onclick="hubExportInterpretation()">Export interpretation + provenance</button></div><pre class="hub-console" id="hubInterpretOut">Awaiting real API records.</pre><div class="hub-section"><h3>Optional secured AI backend</h3><p class="hub-note">When you deploy a backend you control, enter its HTTPS endpoint here. The browser sends only the selected evidence bundle; the backend should hold any model credentials. No endpoint is prefilled or assumed.</p><div class="hub-field"><label>Your secured interpretation endpoint</label><input id="hubAiEndpoint" type="url" placeholder="https://your-domain.example/api/interpret"/></div><div class="row" style="margin-top:8px"><button class="btn" onclick="hubCallAIBackend()">Send evidence to my backend</button><span id="hubAiStatus" class="api-status">NOT CONFIGURED</span></div><pre class="hub-console" id="hubAiOut">No AI backend configured.</pre></div></div>
  <div class="card"><h2>06 · Large Dataset Processing Engine</h2><p class="hub-note">Streaming CSV processor: reads file slices in a Web Worker, updates online statistics without loading the full file into the page's main thread. It supports quoted commas and escaped quotes; embedded newlines inside quoted CSV cells are not supported in this first engine. Very large files remain limited by browser/device storage and available memory.</p><div class="row"><input id="hubBigFile" type="file" accept=".csv,text/csv"/><button class="btn primary" onclick="hubProcessLargeCSV()">Process large CSV in chunks</button><span id="hubBigStatus" class="api-status">READY</span></div><pre class="hub-console" id="hubBigOut">Choose a CSV file. No sample data are loaded automatically.</pre></div>
- <div class="card"><h2>07 · Reproducible Experiment Runner</h2><p class="hub-note">Save a timestamped experiment manifest with source snapshot hashes, exact parameters, software version, algorithm name, random seed and output hash. Reproducibility is limited by upstream data revisions and browser/runtime differences; raw API responses are retained in the export bundle.</p><div class="grid"><div class="hub-field"><label>Experiment title</label><input id="hubExpTitle" value="Satellite observation metadata analysis"/></div><div class="hub-field"><label>Research question</label><input id="hubExpQuestion" placeholder="What relationship or property will be examined?"/></div><div class="hub-field"><label>Method / parameters</label><textarea id="hubExpMethod" rows="3" placeholder="Selection, filters, equations, thresholds, units, validation..."></textarea></div><div class="hub-field"><label>Random seed (if used)</label><input id="hubExpSeed" type="number" value="20261226"/></div></div><div class="row"><button class="btn primary" onclick="hubSaveExperiment()">Create reproducibility manifest</button><button class="btn" onclick="hubExportExperiments()">Export experiment archive</button></div><pre class="hub-console" id="hubExpOut">No experiment manifest created.</pre></div>
+ <div class="card"><h2>07 · Reproducible Experiment Runner</h2><p class="hub-note">Save a timestamped experiment manifest with source snapshot hashes, exact parameters, software version, algorithm name, random seed and output hash. Reproducibility is limited by upstream data revisions and browser/runtime differences; raw API responses are retained in the export bundle.</p><div class="grid"><div class="hub-field"><label>Experiment title</label><input id="hubExpTitle" value="Satellite observation metadata analysis"/></div><div class="hub-field"><label>Research question</label><input id="hubExpQuestion" placeholder="What relationship or property will be examined?"/></div><div class="hub-field"><label>Method / parameters</label><textarea id="hubExpMethod" rows="3" placeholder="Selection, filters, equations, thresholds, units, validation..."></textarea></div><div class="hub-field"><label>Random seed (if used)</label><input id="hubExpSeed" type="number" value="20261226"/></div></div><div class="row"><button class="btn primary" onclick="hubSaveExperiment()">Create reproducibility manifest</button><button class="btn" onclick="hubExportExperiments()">Export experiment archive</button></div><pre class="hub-console" id="hubExpOut">No experiment manifest created.</pre></div> <div class="card" id="hubMissionIntelligence">
+  <h2>08 · Mission Identity Audit & Scheduled Observation</h2>
+  <p class="hub-note">This layer adds an evidence-bounded identity audit and a browser-session refresh routine. Satellite identity fields are shown only when a provider actually supplies them. CelesTrak GP/TLE records contain orbital elements, not a verified operator, country, or instrument registry; those fields are explicitly marked unavailable rather than guessed.</p>
+  <div class="grid">
+   <div class="hub-field"><label for="hubMissionPick">Fetched satellite record</label><select id="hubMissionPick"><option value="">Fetch CelesTrak orbital elements first</option></select></div>
+   <div class="hub-field"><label>Mission identity evidence</label><button class="btn primary" onclick="hubBuildMissionAudit()">Build identity audit</button></div>
+  </div>
+  <pre class="hub-console" id="hubMissionAudit">No satellite selected. Fetch CelesTrak data, then build an audit.</pre>
+  <div class="hub-section">
+   <h3>Session-based automatic refresh</h3>
+   <p class="hub-note">While this page remains open, the routine re-runs the existing public-feed workflow at the selected interval. It does not run in the background after the tab is closed, does not create a cloud archive, and stops when you press Stop.</p>
+   <div class="row"><div class="hub-field"><label for="hubRoutineInterval">Refresh interval</label><select id="hubRoutineInterval"><option value="15">Every 15 minutes</option><option value="30" selected>Every 30 minutes</option><option value="60">Every 60 minutes</option></select></div><button class="btn primary" id="hubRoutineStart" onclick="hubStartRoutine()">Start scheduled routine</button><button class="btn" onclick="hubStopRoutine()">Stop routine</button><span class="api-status" id="hubRoutineStatus">STOPPED</span></div>
+   <pre class="hub-console" id="hubRoutineLog">No scheduled run started.</pre>
+  </div>
+ </div>
 </section>
 
 <section class="page" id="studio">
@@ -1835,4 +1849,55 @@ function exportUnifiedArchive(){const a=stecArchiveRead(),blob=new Blob([JSON.st
 })();
 </script>
 
+<script>
+/* STEC mission identity audit + session-only scheduler. Uses existing HUB data and fetch workflow. */
+(function(){
+ let routineTimer=null, routineRuns=0;
+ const el=id=>document.getElementById(id);
+ window.hubBuildMissionAudit=function(){
+  const pick=el('hubMissionPick'),out=el('hubMissionAudit');
+  if(typeof HUB==='undefined'||!Array.isArray(HUB.satellites)||!HUB.satellites.length){out.textContent='No live CelesTrak records are loaded. Fetch current orbit data first.';return}
+  const sat=HUB.satellites.find(x=>x.norad===pick.value);
+  if(!sat){out.textContent='Choose a valid satellite record from the fetched provider response.';return}
+  const l1=sat.tle1||'',l2=sat.tle2||'';
+  const epoch=l1.length>=32?l1.slice(18,32).trim():'Not supplied';
+  const inc=Number(l2.slice(8,16)),raan=Number(l2.slice(17,25)),ecc=l2.length>=33?Number('0.'+l2.slice(26,33)):NaN;
+  const arg=Number(l2.slice(34,42)),ma=Number(l2.slice(43,51)),mm=Number(l2.slice(52,63));
+  const lines=[
+   'STEC MISSION IDENTITY AUDIT','Generated (UTC): '+new Date().toISOString(),
+   'Source: CelesTrak public GP/TLE response','Object name: '+(sat.name||'Not supplied'),
+   'NORAD catalog number: '+(sat.norad||'Not supplied'),'Element epoch (raw TLE field): '+epoch,
+   'Inclination: '+(Number.isFinite(inc)?inc.toFixed(4)+' deg':'Not parseable'),
+   'RAAN: '+(Number.isFinite(raan)?raan.toFixed(4)+' deg':'Not parseable'),
+   'Eccentricity: '+(Number.isFinite(ecc)?ecc.toFixed(7):'Not parseable'),
+   'Argument of perigee: '+(Number.isFinite(arg)?arg.toFixed(4)+' deg':'Not parseable'),
+   'Mean anomaly: '+(Number.isFinite(ma)?ma.toFixed(4)+' deg':'Not parseable'),
+   'Mean motion: '+(Number.isFinite(mm)?mm.toFixed(8)+' rev/day':'Not parseable'),
+   'Operator: NOT PROVIDED by this GP/TLE record','Country: NOT PROVIDED by this GP/TLE record',
+   'Sensor / payload: NOT PROVIDED by this GP/TLE record',
+   'Current latitude / longitude / altitude: not derived by this audit; use the existing SGP4 visualization/propagation module.',
+   'Evidence boundary: TLE orbital elements are not a direct GPS observation and do not identify payload ownership or sensor.',
+   'Raw TLE line 1: '+l1,'Raw TLE line 2: '+l2
+  ];
+  out.textContent=lines.join('\n');
+ };
+ function syncMissionPicker(){
+  const pick=el('hubMissionPick'); if(!pick||typeof HUB==='undefined'||!Array.isArray(HUB.satellites))return;
+  const prior=pick.value;pick.replaceChildren();
+  if(!HUB.satellites.length){const o=document.createElement('option');o.value='';o.textContent='No CelesTrak records loaded';pick.appendChild(o);return}
+  HUB.satellites.forEach(s=>{const o=document.createElement('option');o.value=s.norad;o.textContent=(s.name||'Unnamed object')+' · NORAD '+s.norad;pick.appendChild(o)});
+  if(HUB.satellites.some(s=>s.norad===prior))pick.value=prior;
+ }
+ const oldFetchSatellites=window.hubFetchSatellites;
+ if(typeof oldFetchSatellites==='function')window.hubFetchSatellites=async function(){await oldFetchSatellites.apply(this,arguments);syncMissionPicker()};
+ document.addEventListener('DOMContentLoaded',syncMissionPicker);
+ window.hubStartRoutine=function(){
+  if(routineTimer){el('hubRoutineLog').textContent='Scheduled routine is already running.';return}
+  const mins=Math.max(15,Math.min(60,Number(el('hubRoutineInterval').value)||30));
+  const run=async()=>{routineRuns++;const started=new Date().toISOString();el('hubRoutineStatus').textContent='RUN '+routineRuns+' · RUNNING';el('hubRoutineLog').textContent='Run '+routineRuns+' started (UTC): '+started+'\nCalling the existing public-feed workflow…';try{await hubFetchAll();el('hubRoutineLog').textContent+='\nCompleted (UTC): '+new Date().toISOString()+'\nCheck each provider status above; failed feeds remain failed and are not replaced with sample data.'}catch(e){el('hubRoutineLog').textContent+='\nRoutine error: '+e.message}el('hubRoutineStatus').textContent='ACTIVE · '+mins+' MIN';};
+  run();routineTimer=setInterval(run,mins*60000);el('hubRoutineStatus').textContent='ACTIVE · '+mins+' MIN';
+ };
+ window.hubStopRoutine=function(){if(routineTimer){clearInterval(routineTimer);routineTimer=null}el('hubRoutineStatus').textContent='STOPPED';el('hubRoutineLog').textContent+='\nRoutine stopped by user (UTC): '+new Date().toISOString()};
+})();
+</script>
 </body></html>
