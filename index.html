@@ -4,8 +4,8 @@
 <head>
 <meta charset="utf-8"/>
 <meta content="width=device-width,initial-scale=1" name="viewport"/>
-<title>STEC v6 — Scientific Research Computer</title>
-<meta name="description" content="STEC v6 multi-source scientific research computer with live public science feeds, satellite catalogues, data ingestion, provenance and advanced numerical analysis."/>
+<title>Space Time Engineering Computer Research</title>
+<meta name="description" content="Space Time Engineering Computer Research — evidence-first scientific research platform using attributed public observations, reproducible analysis and transparent simulations."/>
 <style>
 *{box-sizing:border-box}body{margin:0;background:#05080f;color:#e8f3ff;font:14px Arial,sans-serif}button,input,textarea,select{font:inherit}button{cursor:pointer}.top{position:sticky;top:0;z-index:20;background:#08101cf5;border-bottom:1px solid #26415d;padding:10px 14px;display:flex;gap:8px;align-items:center;flex-wrap:wrap}.brand{font-weight:900;letter-spacing:2px;margin-right:auto}.brand b{color:#4edcff}.nav button,.btn{background:#0d1928;color:#dceeff;border:1px solid #2a4965;border-radius:8px;padding:8px 11px}.nav button.active,.btn.primary{border-color:#4edcff;color:#4edcff}.wrap{max-width:1450px;margin:auto;padding:16px}.page{display:none}.page.on{display:block}.card{background:linear-gradient(145deg,#0b1725,#07101a);border:1px solid #203c56;border-radius:15px;padding:16px;margin-bottom:14px}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:12px}.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}.kpi{background:#091522;border:1px solid #203d57;border-radius:12px;padding:12px}.big{font-size:26px;font-weight:800;color:#4edcff}.muted{color:#8da6be}.good{color:#65efa0}.warn{color:#ffd369}.bad{color:#ff6f7d}pre,textarea{width:100%;background:#02060c;color:#cde7ff;border:1px solid #203d57;border-radius:9px;padding:11px;font-family:Consolas,monospace}textarea{min-height:250px;resize:vertical}.row{display:flex;gap:8px;align-items:center;flex-wrap:wrap}.row>*{max-width:100%}input,select{background:#071321;color:#e8f3ff;border:1px solid #294760;border-radius:8px;padding:9px}.log{max-height:430px;overflow:auto}.event{padding:9px;border-bottom:1px solid #193047;font-family:Consolas,monospace;font-size:12px}.bar{height:8px;background:#13253a;border-radius:10px;overflow:hidden}.bar i{display:block;height:100%;width:0;background:#4edcff}.boot{position:fixed;inset:0;z-index:100;background:#02050a;display:grid;place-items:center}.bootbox{width:min(700px,92vw);padding:28px;border:1px solid #26445f;border-radius:16px;background:#07111d}.logo{font-size:42px;font-weight:900;letter-spacing:5px;color:#4edcff}.load{height:8px;background:#14273b;border-radius:8px;margin:18px 0;overflow:hidden}.load i{display:block;height:100%;width:0;background:#4edcff;animation:load 2s forwards}@keyframes load{to{width:100%}}
 #machine{height:540px;position:relative;overflow:hidden;border:1px solid #294760;border-radius:15px;background:radial-gradient(circle,#132d48,#03070c 68%);touch-action:none}.scene{position:absolute;left:50%;top:50%;width:620px;height:360px;transform:translate(-50%,-50%);transform-style:preserve-3d;perspective:1000px}.board{position:absolute;inset:0;border:2px solid #41657f;border-radius:22px;background:linear-gradient(145deg,#142331,#07101a);box-shadow:0 30px 80px #000b,inset 0 0 35px #1b4d6b;transform-style:preserve-3d;transition:.15s}.mod{position:absolute;width:120px;height:72px;border:2px solid #37627d;border-radius:10px;background:#071725ee;display:grid;place-items:center;text-align:center;font-size:11px;transition:.15s}.mod b{color:#4edcff}.mod.hot{border-color:#4edcff;box-shadow:0 0 25px #4edcff88}.m1{left:250px;top:140px}.m2{left:55px;top:55px}.m3{left:445px;top:55px}.m4{left:55px;top:230px}.m5{left:445px;top:230px}.m6{left:250px;top:40px}.m7{left:250px;top:245px}.m8{left:12px;top:145px}.m9{left:488px;top:145px}.trace{position:absolute;height:2px;background:#4edcff55;transform-origin:left center}
@@ -77,17 +77,48 @@ pre{white-space:pre-wrap;overflow-wrap:anywhere;word-break:break-word;max-width:
 
 
 #stecMissionResults .mission-card{border:1px solid #24435e;border-radius:10px;padding:10px;background:#081522;min-width:0}#stecMissionResults .mission-card h4{margin:0 0 6px}#stecMissionResults .mission-card p{margin:4px 0;color:#a9bfd3;font-size:12px}#stecMissionResults button{margin:5px 5px 0 0}#stecMissionPayload{font-size:12px;color:#cfe5fa}
+
+/* STEC Data Intelligence Studio — local, transparent, reproducible analysis */
+.studio-hero{padding:20px;border:1px solid #3285aa;border-radius:16px;background:radial-gradient(circle at 85% 10%,#104766 0,#091827 42%,#050b12 82%)}
+.studio-hero h1{font-size:clamp(26px,4vw,42px);margin:5px 0 8px}
+.studio-drop{border:2px dashed #367c9f;border-radius:14px;padding:24px;text-align:center;background:#061321;transition:.2s}
+.studio-drop.drag{border-color:#65efa0;background:#0a211c}
+.studio-stat-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(135px,1fr));gap:9px}
+.studio-stat{border:1px solid #23435d;border-radius:10px;padding:11px;background:#071522}
+.studio-stat b{display:block;font-size:11px;color:#91aabe;margin-bottom:5px}
+.studio-stat strong{font-size:21px;color:#4edcff}
+.studio-table-wrap{max-height:390px;overflow:auto;border:1px solid #203d57;border-radius:10px}
+.studio-table{border-collapse:collapse;width:100%;font-size:12px;white-space:nowrap}
+.studio-table th,.studio-table td{padding:8px;border-bottom:1px solid #1b3449;text-align:left}
+.studio-table th{position:sticky;top:0;background:#102235;color:#4edcff;z-index:1}
+.studio-table tr:hover td{background:#102033}
+.studio-controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap}
+.studio-controls input,.studio-controls select{min-width:120px}
+.studio-note{font-size:12px;color:#91aabe;line-height:1.5}
+.studio-pill{display:inline-block;border:1px solid #2d5975;border-radius:999px;padding:4px 8px;font-size:11px;color:#9bdfff;margin:2px}
+.studio-warning{border-left:3px solid #ffd369;background:#17170f;padding:10px;border-radius:7px}
+.studio-good{border-left:3px solid #65efa0;background:#081a15;padding:10px;border-radius:7px}
+@media(max-width:650px){.studio-drop{padding:16px}.studio-table{font-size:11px}}
+
+
+/* STEC v8 Live Science Hub */
+.api-status{display:inline-block;padding:4px 8px;border:1px solid #35536d;border-radius:20px;font-size:11px;color:#a8c6da}.api-status.ok{color:#65efa0;border-color:#287a55}.api-status.err{color:#ff8995;border-color:#8b3542}.api-status.busy{color:#ffd369;border-color:#8a7130}
+.source-row{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;padding:10px;border-bottom:1px solid #1d354a}.source-row:last-child{border-bottom:0}.source-row small{display:block;color:#8da6be;margin-top:4px;overflow-wrap:anywhere}
+#stecGlobe{height:470px;width:100%;display:block;background:#020812;border:1px solid #25435e;border-radius:12px}.hub-console{max-height:300px;overflow:auto;background:#02060c;border:1px solid #203d57;border-radius:10px;padding:12px;font:12px Consolas,monospace;white-space:pre-wrap}.hub-metric{background:#071522;border:1px solid #24445f;border-radius:10px;padding:11px}.hub-metric b{display:block;color:#8faabe;font-size:11px}.hub-metric strong{display:block;color:#4edcff;font-size:22px;margin-top:4px}.hub-field{display:flex;flex-direction:column;gap:5px}.hub-field input,.hub-field select,.hub-field textarea{width:100%;min-width:0}.hub-note{font-size:12px;color:#91aabe;line-height:1.5}.hub-table{width:100%;border-collapse:collapse;font-size:12px}.hub-table th,.hub-table td{padding:7px;border-bottom:1px solid #1d354a;text-align:left;overflow-wrap:anywhere}.hub-table th{color:#4edcff}.hub-section{border:1px solid #26445e;border-radius:12px;padding:13px;background:#07121e;margin-top:12px}
+
 </style>
+<link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
 </head>
 <body>
 <div class="boot" id="boot"><div class="bootbox"><div class="logo">STEC</div><h2>SPACE-TIME ENGINEERED COMPUTER</h2><div class="load"><i></i></div><div class="muted" id="bootmsg">Checking virtual hardware…</div></div></div>
-<header class="top"><div class="brand"><b>STEC</b> — Space-Time Engineered Computer <span class="muted">| STEC Research Core</span><span class="creator-badge">Created by <strong>priyanshphysicist</strong></span></div><div class="nav" id="nav"></div></header>
+<header class="top"><div class="brand"><b>STEC</b> — Space Time Engineering Computer Research <span class="muted">| Scientific Research Core</span><span class="creator-badge">Created by <strong>priyanshphysicist</strong></span></div><div class="nav" id="nav"></div></header>
 <main class="wrap">
-<section class="page on" id="dashboard"><div class="card"><h1>STEC Computer Control Center</h1><p class="muted">The STEC research computer. STEC is the computer. Its internal processor is a virtual CPU execution core used by the browser implementation. Watch the computer clock, internal state, research fields, stored data, simulations and conditional future scenarios from one place.</p><div class="grid"><div class="kpi"><b>Computer Time</b><br/><span class="big" id="clock">--:--:--</span><br/><span class="muted small" id="date">----</span></div><div class="kpi"><b>STEC Uptime</b><br/><span class="big" id="uptime">0 s</span><br/><span class="muted">since boot</span></div><div class="kpi"><b>Simulation Time</b><br/><span class="big" id="simtime">0</span><br/><span class="muted">research steps</span></div></div></div><div class="kpis"><div class="kpi">CPU Load<br/><span class="big" id="cpu">0%</span></div><div class="kpi">RAM Used<br/><span class="big" id="ram">0%</span></div><div class="kpi">Temperature<br/><span class="big" id="temp">--°C</span></div><div class="kpi">Instructions<br/><span class="big" id="ins">0</span></div><div class="kpi">Research Records<br/><span class="big" id="jobs">0</span></div></div><div class="grid" style="margin-top:14px"><div class="card"><h3>Computer State</h3><div class="good" id="state">READY</div><p class="muted">Current operation: <b id="op">idle</b></p><div class="bar"><i id="rbar"></i></div><div class="engine-note">The bar is RAM occupancy, not CPU speed.</div></div><div class="card"><h3>Live Internal Monitor</h3><div class="system-led"><span class="led on" id="statusLed"></span><span id="ledText">READY — no active job</span></div><div class="monitor-grid" style="margin-top:10px"><div class="monitor-item"><b>STEC CPU core is doing</b><span id="cpuTask">Idle / waiting</span></div><div class="monitor-item"><b>RAM is storing</b><span id="ramTask">0 bytes of 1 MiB</span></div><div class="monitor-item"><b>Simulation time is</b><span id="simMeaning">0.00 s model time</span></div><div class="monitor-item"><b>Compute time pressure</b><span id="timePressure">0% — no active job</span></div><div class="monitor-item"><b>STEC uptime means</b><span id="uptimeMeaning">0 s since STEC boot</span></div><div class="monitor-item"><b>Current research engine</b><span id="engineTask">None</span></div></div></div><div class="card result-card"><h3>Latest Result — What produced it?</h3><pre id="result">No experiment yet. Run a Research, Space-Time, Quantum, Future or Universe job.</pre></div><div class="card"><h3>Total STEC Activity — What / Where / Why</h3><div class="monitor-grid"><div class="monitor-item"><b>Activity source</b><span id="activitySource">STEC internal software</span></div><div class="monitor-item"><b>Active location</b><span id="activityLocation">Dashboard / idle</span></div><div class="monitor-item"><b>Active research topic</b><span id="activeTopic">None</span></div><div class="monitor-item"><b>Data being processed</b><span id="activeData">No active dataset</span></div><div class="monitor-item"><b>Universe activity</b><span id="universeStatus">Not running</span></div><div class="monitor-item"><b>Latest result source</b><span id="resultMeaning">No result yet</span></div></div></div><div class="card"><h3><span class="pulse-dot"></span>Live Whole-Line Activity — Data / Research / Universe</h3><p class="muted">Every active event is kept inside this column. Nothing is allowed to overflow into another dashboard column.</p><div class="activity-stream" id="dashboardActivityStream"></div></div><div class="card"><h3>Every Indicator Explained</h3><pre id="meaningGuide">Computer Time = browser/device clock.
+<section class="page on" id="dashboard"><div class="card"><h1>STEC Computer Control Center</h1><p class="muted">The STEC research computer. STEC is the computer. Its internal processor is a virtual CPU execution core used by the browser implementation. Watch the computer clock, internal state, research fields, stored data, simulations and conditional future scenarios from one place.</p><div class="grid"><div class="kpi"><b>Computer Time</b><br/><span class="big" id="clock">--:--:--</span><br/><span class="muted small" id="date">----</span></div><div class="kpi"><b>STEC Uptime</b><br/><span class="big" id="uptime">0 s</span><br/><span class="muted">since boot</span></div><div class="kpi"><b>Simulation Time</b><br/><span class="big" id="simtime">0</span><br/><span class="muted">research steps</span></div></div></div><div class="kpis"><div class="kpi">STEC Virtual Workload<br/><span class="big" id="cpu">0%</span><div class="small muted">software estimate, not physical CPU telemetry</div></div><div class="kpi">STEC Virtual RAM Used<br/><span class="big" id="ram">0%</span><div class="small muted">internal 1 MiB model memory</div></div><div class="kpi">External Weather Temperature<br/><span class="big" id="temp">--°C</span><div class="small muted">Open-Meteo model value at selected coordinates; not device temperature</div></div><div class="kpi">Instructions<br/><span class="big" id="ins">0</span></div><div class="kpi">Research Records<br/><span class="big" id="jobs">0</span></div></div><div class="grid" style="margin-top:14px"><div class="card"><h3>Computer State</h3><div class="good" id="state">READY</div><p class="muted">Current operation: <b id="op">idle</b></p><div class="bar"><i id="rbar"></i></div><div class="engine-note">The bar is RAM occupancy, not CPU speed.</div></div><div class="card"><h3>Live Internal Monitor</h3><div class="system-led"><span class="led on" id="statusLed"></span><span id="ledText">READY — no active job</span></div><div class="monitor-grid" style="margin-top:10px"><div class="monitor-item"><b>STEC CPU core is doing</b><span id="cpuTask">Idle / waiting</span></div><div class="monitor-item"><b>RAM is storing</b><span id="ramTask">0 bytes of 1 MiB</span></div><div class="monitor-item"><b>Simulation time is</b><span id="simMeaning">0.00 s model time</span></div><div class="monitor-item"><b>Compute time pressure</b><span id="timePressure">0% — no active job</span></div><div class="monitor-item"><b>STEC uptime means</b><span id="uptimeMeaning">0 s since STEC boot</span></div><div class="monitor-item"><b>Current research engine</b><span id="engineTask">None</span></div></div></div><div class="card result-card"><h3>Latest Result — What produced it?</h3><pre id="result">No experiment yet. Run a Research, Space-Time, Quantum, Future or Universe job.</pre></div><div class="card"><h3>Total STEC Activity — What / Where / Why</h3><div class="monitor-grid"><div class="monitor-item"><b>Activity source</b><span id="activitySource">STEC internal software</span></div><div class="monitor-item"><b>Active location</b><span id="activityLocation">Dashboard / idle</span></div><div class="monitor-item"><b>Active research topic</b><span id="activeTopic">None</span></div><div class="monitor-item"><b>Data being processed</b><span id="activeData">No active dataset</span></div><div class="monitor-item"><b>Universe activity</b><span id="universeStatus">Not running</span></div><div class="monitor-item"><b>Latest result source</b><span id="resultMeaning">No result yet</span></div></div></div><div class="card"><h3><span class="pulse-dot"></span>Live Whole-Line Activity — Data / Research / Universe</h3><p class="muted">Every active event is kept inside this column. Nothing is allowed to overflow into another dashboard column.</p><div class="activity-stream" id="dashboardActivityStream"></div></div><div class="card"><h3>Every Indicator Explained</h3><pre id="meaningGuide">Computer Time = browser/device clock.
 STEC Uptime = time since STEC software booted.
 Simulation Time = elapsed mathematical model-time, not real universe time.
-CPU Load = estimated load of STEC's internal browser virtual execution core.
-RAM Used = non-zero bytes in STEC's simulated 1 MiB RAM.
+STEC Virtual Workload = deterministic software workload indicator; not physical CPU telemetry.
+STEC Virtual RAM = non-zero bytes in the browser model's 1 MiB RAM.
+External Weather Temperature = Open-Meteo model value for selected coordinates; not laptop temperature.
 Time Pressure = elapsed fraction of the active job's defined compute budget.
 LED = software activity indicator; not a physical LED.</pre></div><div class="card"><h3>What is the computer handling right now?</h3><pre id="handling">STEC CPU core: idle
 RAM: 0 / 1,048,576 bytes used
@@ -131,7 +162,7 @@ HALT</textarea><div class="row"><button class="btn primary" onclick="runAssembly
 <section class="page" id="spacetime"><div class="card"><h2>Space-Time Numerical Engine</h2><p class="muted">A finite-grid mathematical experiment for studying field evolution. It is a simulation, not physical spacetime manipulation.</p><div class="row"><label>Grid <input id="sn" max="80" min="8" type="number" value="32"/></label><label>Source <input id="ss" step=".1" type="number" value="1"/></label><label>Coupling <input id="sc" step=".01" type="number" value=".24"/></label><label>Steps <input id="si" max="300" min="1" type="number" value="40"/></label><button class="btn primary" onclick="runSpaceTime()">Run Space-Time</button></div><canvas height="430" id="space" style="width:100%;margin-top:12px" width="900"></canvas><pre id="spaceResult">No field run.</pre></div></section>
 <section class="page" id="quantum"><div class="card"><h2>Quantum Physics Research Engine</h2><p class="muted">Simplified 1-D numerical particle-in-a-box experiment using a finite-difference energy model.</p><div class="row"><label>Mass factor <input id="qm" step=".1" type="number" value="1"/></label><label>Well width <input id="qw" step=".1" type="number" value="10"/></label><label>Level n <input id="qn" max="10" min="1" type="number" value="1"/></label><button class="btn primary" onclick="runQuantum()">Run Quantum</button></div><canvas height="360" id="qplot" style="width:100%;margin-top:12px" width="900"></canvas><pre id="qresult">No quantum experiment.</pre></div></section>
 <section class="page" id="future"><div class="card"><h2>Future Effect / Scenario Engine</h2><p class="muted">This does not predict the real future. It calculates a conditional scenario from the assumptions you choose.</p><div class="row"><select id="scenario"><option value="st">Space-Time computing</option><option value="q">Quantum scaling</option><option value="cos">Cosmology model</option><option value="mat">Advanced material response</option></select><label>Input <input id="finput" step=".1" type="number" value="1"/></label><label>Years/steps <input id="fsteps" max="100" min="1" type="number" value="20"/></label><button class="btn primary" onclick="runFuture()">Run Scenario</button></div><canvas height="360" id="fplot" style="width:100%;margin-top:12px" width="900"></canvas><pre id="fresult">No scenario run.</pre><div class="card" style="margin-top:12px"><h3>Current Research Data Analysis</h3><p class="muted">Latest stored scientific records used as reference inputs for conditional future-effect analysis.</p><div class="data-panel" id="futureDataPanel">No stored research data yet.</div></div></div></section>
-<section class="page" id="memory"><div class="grid"><div class="card"><h2>RAM Inspector</h2><div class="row"><input id="addr" type="number" value="96"/><button class="btn" onclick="inspectRAM()">Read</button></div><pre id="ramout"></pre></div><div class="card"><h2>Research Data Store</h2><pre id="store"></pre><button class="btn" onclick="clearStore()">Clear Research Store</button></div></div></section>
+<section class="page" id="memory"><div class="grid"><div class="card"><h2>RAM Inspector</h2><div class="row"><input id="addr" type="number" value="96"/><button class="btn" onclick="inspectRAM()">Read</button></div><pre id="ramout"></pre></div></div></section>
 <section class="page" id="activity"><div class="card"><h2>Internal Activity Monitor</h2><p class="muted">This is the computer's own activity log—not social/online activity.</p><div class="row"><button class="btn primary" onclick="runSelfTest()">Run Full Self-Test</button><button class="btn" onclick="exportActivity()">Export Activity JSON</button><button class="btn" onclick="clearActivity()">Clear</button></div><div class="log" id="events" style="margin-top:10px"></div></div></section>
 <section class="page" id="hardware"><div class="card"><h2>STEC Computer Engineering Backside</h2><p class="research-author"><b>Researcher:</b> priyanshphysicist</p><div class="row"><button class="btn primary" onclick="view3d('assembled')">Assembled</button><button class="btn" onclick="view3d('exploded')">Exploded</button><button class="btn" onclick="view3d('top')">Top</button><button class="btn" onclick="view3d('service')">Service</button><button class="btn" onclick="reset3d()">Reset</button></div><div id="machine"><div class="scene" id="scene"><div class="board"><div class="mod m1"><b>STEC CPU CORE</b><br/>ALU + Control</div><div class="mod m2"><b>FPGA</b><br/>Accelerator</div><div class="mod m3"><b>MEMORY</b><br/>Research RAM</div><div class="mod m4"><b>QUANTUM I/F</b><br/>Research</div><div class="mod m5"><b>PHOTONIC</b><br/>Research</div><div class="mod m6"><b>AI/NPU</b><br/>Future accelerator</div><div class="mod m7"><b>SPACE-TIME</b><br/>Numerical engine</div><div class="mod m8"><b>POWER</b><br/>Model</div><div class="mod m9"><b>COOLING</b><br/>Model</div></div></div></div></div></section>
 <section class="page" id="paper"><div class="card"><h2>STEC Advanced Research Paper</h2><p class="research-author"><b>Researcher / Project Author:</b> priyanshphysicist</p><p class="muted">Every research-paper topic is expandable. Open a topic to inspect the research question, variables, activity chain, data produced and conditional future-effect path.</p><h3>Title</h3><pre>STEC: Space-Time Engineered Computer — A Hybrid Numerical Architecture for Coupled Classical, Quantum, Relativistic and Cosmological Research</pre><h3>Abstract</h3><p>STEC is a research-computing architecture combining a virtual instruction engine, numerical field evolution, quantum-mechanical toy models, scenario analysis, persistent datasets and an observable activity trace. A simulation result alone is not a new law of physics; physical claims require mathematical consistency, numerical validation, comparison with established theory and independent observation or experiment.</p><h3>Research Topics — Open for Full Activity</h3><div id="paperTopics"></div>
@@ -283,6 +314,93 @@ HALT</textarea><div class="row"><button class="btn primary" onclick="runAssembly
 <div class="sat-meta"><div class="sat-stat"><b>Tracked spacecraft / instrument</b><span id="satName">Not loaded</span></div><div class="sat-stat"><b>Observed region</b><span id="satRegion">Not available</span></div><div class="sat-stat"><b>Coordinates (if supplied)</b><span id="satCoords">Not available</span></div><div class="sat-stat"><b>Observation timestamp (UTC)</b><span id="satTime">Not available</span></div><div class="sat-stat"><b>Data product / what it shows</b><span id="satMeaning">Earth observation imagery</span></div><div class="sat-stat"><b>Retrieved by STEC (UTC)</b><span id="satRetrieved">—</span></div><div class="sat-stat"><b>Connection status</b><span class="warn" id="satStatus">READY</span></div><div class="sat-map" id="satLocationPanel">Location footprint appears when the data product supplies coordinates.</div></div></div>
 <div class="sat-foot"><b>Scientific limitation:</b> DSCOVR/EPIC provides periodic Earth images, not continuous live video. GOES images are provider-hosted latest-frame products; STEC labels retrieval time separately from the instrument observation time. Coverage, cadence and image availability depend on the provider.</div>
 
+
+<div class="fieldcard" id="stecMultiSatImageLab" style="margin-top:16px;border:1px solid #4b91bd;background:linear-gradient(145deg,#071a2b,#050b13);padding:16px;border-radius:14px">
+ <div class="sat-head"><div><div class="sat-live"><span class="pulse-dot"></span> MULTI-SATELLITE IMAGE OBSERVATORY</div><h2 style="margin:7px 0">🛰️ Satellite-by-Satellite Real Image Viewer</h2><p class="muted" style="margin:0">Request dated Earth-observation imagery from NASA GIBS. Each image is fetched from the selected satellite instrument layer; no placeholder or generated satellite image is used.</p></div><span class="source-chip" id="multiSatState">READY · NOT FETCHED</span></div>
+ <div class="grid" style="margin-top:12px">
+  <label>Satellite / instrument layer
+   <select id="multiSatLayer" style="width:100%">
+    <option value="MODIS_Terra_CorrectedReflectance_TrueColor">Terra · MODIS · True Color</option>
+    <option value="MODIS_Aqua_CorrectedReflectance_TrueColor">Aqua · MODIS · True Color</option>
+    <option value="VIIRS_SNPP_CorrectedReflectance_TrueColor">Suomi-NPP · VIIRS · True Color</option>
+    <option value="VIIRS_NOAA20_CorrectedReflectance_TrueColor">NOAA-20 · VIIRS · True Color</option>
+    <option value="VIIRS_NOAA21_CorrectedReflectance_TrueColor">NOAA-21 · VIIRS · True Color</option>
+    <option value="VIIRS_NOAA20_CorrectedReflectance_BandsM11-I2-I1">NOAA-20 · VIIRS · False Color (M11-I2-I1)</option>
+    <option value="MODIS_Terra_CorrectedReflectance_Bands721">Terra · MODIS · False Color (7-2-1)</option>
+    <option value="MODIS_Aqua_CorrectedReflectance_Bands721">Aqua · MODIS · False Color (7-2-1)</option>
+   </select>
+  </label>
+  <label>Observation date (UTC)<input type="date" id="multiSatDate" style="width:100%"/></label>
+  <label>Image area
+   <select id="multiSatArea" style="width:100%">
+    <option value="-180,-90,180,90">Global · whole Earth</option>
+    <option value="65,5,100,40">India · regional view</option>
+    <option value="-130,20,-60,55">North America</option>
+    <option value="-20,30,55,75">Europe</option>
+    <option value="60,-10,155,55">Asia-Pacific</option>
+    <option value="-85,-60,-30,15">South America</option>
+    <option value="-20,-40,55,40">Africa</option>
+    <option value="110,-50,180,0">Australia</option>
+   </select>
+  </label>
+  <label>Image resolution
+   <select id="multiSatWidth" style="width:100%"><option value="900">900 px · standard</option><option value="1400" selected>1400 px · high</option><option value="1800">1800 px · very high (slower)</option></select>
+  </label>
+ </div>
+ <div class="row" style="margin-top:12px;gap:8px;flex-wrap:wrap">
+  <button class="btn primary" onclick="stecMultiSatFetch()">▶ Fetch selected satellite image</button>
+  <button class="btn" onclick="stecMultiSatLatest()">Find latest published date</button>
+  <button class="btn" onclick="stecMultiSatOpen()">Open full-resolution image ↗</button>
+  <button class="btn" onclick="stecMultiSatExport()">Export observation record</button>
+  <button class="btn" onclick="stecMultiSatClear()">Clear image</button>
+ </div>
+ <div class="small muted" id="multiSatMessage" style="margin:10px 0">Choose a satellite layer, date and region, then fetch. Availability depends on the selected product's processing and archive cadence.</div>
+ <div style="background:#020811;border:1px solid #24435d;border-radius:12px;padding:8px;text-align:center;min-height:180px">
+  <img id="multiSatImage" alt="Fetched satellite Earth observation" style="display:none;max-width:100%;height:auto;max-height:650px;object-fit:contain"/>
+  <div id="multiSatEmpty" class="muted" style="padding:55px 10px">No image fetched. The viewer will show only a successfully returned provider image.</div>
+ </div>
+ <div class="grid" style="margin-top:10px">
+  <div class="sat-stat"><b>Satellite / instrument</b><span id="multiSatName">Not fetched</span></div>
+  <div class="sat-stat"><b>Data product / bands</b><span id="multiSatProduct">Not fetched</span></div>
+  <div class="sat-stat"><b>Requested observation date (UTC)</b><span id="multiSatObsDate">—</span></div>
+  <div class="sat-stat"><b>Region / bounding box</b><span id="multiSatBBox">—</span></div>
+  <div class="sat-stat"><b>Image service</b><span>NASA GIBS WMS · EPSG:4326</span></div>
+  <div class="sat-stat"><b>Retrieved by STEC (UTC)</b><span id="multiSatRetrieved">—</span></div>
+  <div class="sat-stat"><b>Provider response</b><span id="multiSatHTTP">Not requested</span></div>
+  <div class="sat-stat"><b>Image URL</b><span id="multiSatURL" style="word-break:break-all">—</span></div>
+ </div>
+ <p class="muted small" style="margin-top:12px"><b>Scientific interpretation and limitations:</b> this is a NASA GIBS rendered visualization layer derived from satellite observations. It is not raw instrument telemetry, a calibrated Level-1/Level-2 source granule, or continuous live video. The selected date is the product date; it does not prove that the image was captured at the instant the request is made. Product cadence, processing latency, cloud cover, polar gaps, missing tiles, and provider outages can affect availability. A failed request remains failed: STEC never substitutes a generated or placeholder image.</p>
+ <p class="muted small"><b>Record retention:</b> after an image has been successfully downloaded and decoded, STEC stores its observation metadata and provider URL in this browser's local storage under <code>STEC_SATELLITE_IMAGE_RECORDS</code>. This is a local browser record, not a cloud backup. The image binary is not permanently archived by this metadata function. Export the observation record JSON to preserve a portable copy. Clearing browser site data may remove local records.</p>
+ <div class="fieldcard" style="margin-top:10px"><b>Scientific workflow</b><div class="flow" style="margin-top:8px"><span>Provider catalogue</span><i>→</i><span>Layer selection</span><i>→</i><span>Dated image request</span><i>→</i><span>HTTP + image decode check</span><i>→</i><span>Provenance record</span><i>→</i><span>Independent analysis</span></div><p class="small muted" style="margin-bottom:0">A successful HTTP response alone is not treated as proof of a valid image. The browser must decode the returned image before STEC marks the observation as received.</p></div>
+ <div class="fieldcard" style="margin-top:10px"><div class="row" style="justify-content:space-between"><b>Saved satellite observation records</b><button class="btn" onclick="stecMultiSatRenderHistory()">Refresh saved records</button></div><pre id="multiSatHistory" class="small" style="max-height:220px">No successful satellite image records saved in this browser yet.</pre></div>
+ <p class="small"><a href="https://www.earthdata.nasa.gov/eosdis/science-system-description/eosdis-components/gibs" target="_blank" rel="noopener">NASA GIBS documentation ↗</a> · <a href="https://worldview.earthdata.nasa.gov/" target="_blank" rel="noopener">NASA Worldview ↗</a></p>
+
+<div style="margin-top:16px;padding:14px;border:1px solid #315c7a;border-radius:12px;background:#061321">
+ <div class="sat-live">LIVE PROVIDER CATALOGUE · DISCOVER MORE MISSIONS</div>
+ <h3 style="margin:7px 0">Find imagery layers published by NASA GIBS</h3>
+ <p class="muted small">Load the official WMS GetCapabilities catalogue from NASA. The list is built from the live provider response, not a hard-coded claim that every mission has an image feed.</p>
+ <div class="row" style="gap:8px;flex-wrap:wrap">
+  <button class="btn primary" onclick="stecLoadGIBSCatalogue()">↻ Load official layer catalogue</button>
+  <span class="source-chip" id="gibsCatalogStatus">NOT LOADED</span>
+ </div>
+ <div class="grid" style="margin-top:10px">
+  <label>Search mission / satellite / sensor / product
+   <input id="gibsCatalogSearch" type="search" placeholder="e.g. Sentinel, Landsat, VIIRS, MODIS, GOES, Himawari" style="width:100%" oninput="stecFilterGIBSCatalogue()"/>
+  </label>
+  <label>Matching provider layers
+   <select id="gibsCatalogSelect" size="5" style="width:100%;min-height:120px" onchange="stecChooseGIBSLayer()"><option>Load catalogue first…</option></select>
+  </label>
+ </div>
+ <div class="row" style="gap:8px;flex-wrap:wrap;margin-top:8px">
+  <button class="btn" onclick="stecUseGIBSCatalogueLayer()">Use selected layer in image viewer</button>
+  <span class="small muted" id="gibsCatalogCount">No catalogue loaded.</span>
+ </div>
+ <div class="small muted" id="gibsCatalogDetails" style="margin-top:8px">Layer metadata will appear here after a selection.</div>
+ <p class="small muted" style="margin-top:10px">Important: the GIBS catalogue includes many Earth-science visualization layers, not all are natural-colour satellite photographs. Some are derived science products, composites, maps or time-limited products. The actual product title and abstract are shown where supplied.</p>
+</div>
+
+</div>
+
 <div class="fieldcard" id="stecMissionConsole" style="margin-top:14px;border:1px solid #28749a;background:#071321">
 <div class="sat-head"><div><h3 style="margin:0">🛰️ Global Satellite &amp; Mission Data Console</h3><p class="muted" style="margin:5px 0 0">Discover public mission datasets through NASA Earthdata CMR, then run a collection query and inspect the real metadata returned.</p></div><span class="source-chip" id="stecMissionCount">MISSION INDEX READY</span></div>
 <div class="row" style="margin-top:10px;gap:8px;flex-wrap:wrap">
@@ -381,7 +499,7 @@ Status: waiting for query</pre></div></div>
    <label>Source URL<input id="stecMetaSource" placeholder="Official provider URL" style="width:100%"></label><label>DOI / accession<input id="stecMetaDoi" placeholder="DOI or product ID" style="width:100%"></label><label>License<input id="stecMetaLicense" placeholder="CC BY 4.0 / provider terms" style="width:100%"></label><label>Platform / satellite<input id="stecMetaPlatform" placeholder="Sentinel-2A / DSCOVR" style="width:100%"></label><label>Instrument<input id="stecMetaInstrument" placeholder="Sensor / instrument" style="width:100%"></label><label>CRS<input id="stecMetaCrs" placeholder="EPSG:4326" style="width:100%"></label><label>Units<input id="stecMetaUnits" placeholder="SI units and variable units" style="width:100%"></label><label>Acquisition start<input id="stecMetaStart" type="datetime-local" style="width:100%"></label><label>Acquisition end<input id="stecMetaEnd" type="datetime-local" style="width:100%"></label>
   </div><label>Processing / calibration notes<textarea id="stecMetaNotes" rows="2" style="width:100%" placeholder="Calibration, processing level, filters and corrections applied"></textarea></label></details>
   <label style="display:block;margin-top:8px">Choose data file<input id="stecDatasetFile" type="file" accept=".csv,.json,.geojson,application/json,text/csv" style="width:100%"/></label><button class="btn primary" style="margin-top:10px" onclick="stecBackendUpload()">⬆ Upload & store dataset</button><div class="small muted" id="stecUploadStatus" style="margin-top:8px">No upload yet.</div></div>
-  <div class="fieldcard"><h3>4 · Dataset archive</h3><div class="row"><button class="btn primary" onclick="stecBackendDatasets()">↻ Load archive</button><button class="btn" onclick="stecBackendRuns()">Query history</button></div><div id="stecDatasetList" style="margin-top:10px">Connect backend to view saved datasets.</div></div>
+  <div class="fieldcard"><h3>4 · Server-side dataset registry</h3><div class="row"><button class="btn primary" onclick="stecBackendDatasets()">↻ Load archive</button><button class="btn" onclick="stecBackendRuns()">Query history</button></div><div id="stecDatasetList" style="margin-top:10px">Connect backend to view datasets saved on the server. This registry is separate from the local Research Archive.</div></div>
  </div>
  <div class="fieldcard" style="margin-top:12px"><h3>5 · Numerical analysis & reproducibility</h3><div class="row"><select id="stecAnalysisDataset" style="min-width:220px;flex:1"><option value="">Select stored dataset…</option></select><button class="btn primary" onclick="stecBackendAnalyze()">∑ Analyze dataset</button><button class="btn" onclick="stecBackendAdvancedAnalyze()">⚗ Advanced statistics</button><button class="btn" onclick="stecBackendExportAnalysis()">Export analysis JSON</button><button class="btn" onclick="stecBackendDownloadCSV()">⇩ Download CSV</button></div><div id="stecAnalysisStatus" class="small muted" style="margin:8px 0">Select a dataset and run analysis.</div><pre id="stecAnalysisResult" style="max-height:340px">No analysis yet. Summary statistics are computed from numeric fields in the uploaded dataset.</pre></div>
  <div class="small muted" id="stecBackendNotice" style="margin-top:10px">Scientific integrity: catalogue metadata is not the same as downloaded sensor measurements. Analysis output describes only the records actually ingested. This browser UI does not control satellites.</div>
@@ -414,7 +532,30 @@ Research question / reproducible result</pre></div>
 <div class="card"><h3>🖥️ Diagnostics</h3><pre id="advDiagnostics">Browser storage — checking…
 Network — public fetch on demand
 Evidence — source-linked
-Raw records — preserved when available</pre></div>
+Raw records — preserved when available</pre>
+<div class="card" id="stecFlightLab" style="border:1px solid #347ca2;background:linear-gradient(145deg,#081827,#050b13)">
+ <div class="sat-head"><div><div class="sat-live"><span class="pulse-dot"></span> GLOBAL AVIATION OBSERVATION LAB</div><h2 style="margin:7px 0">✈️ Aircraft Position Data — ADS-B / MLAT</h2><p class="muted" style="margin:0">Live aircraft position reports received by a community ground-receiver network. This is not radar coverage, not a complete census of all aircraft, and not airline schedule data.</p></div><span class="source-chip" id="stecFlightState">NOT QUERIED</span></div>
+ <div class="grid" style="margin-top:12px;grid-template-columns:repeat(auto-fit,minmax(170px,1fr))">
+  <label>Centre latitude (−90 to 90)<input id="stecFlightLat" type="number" min="-90" max="90" step="0.001" placeholder="e.g. 28.6139" style="width:100%"></label>
+  <label>Centre longitude (−180 to 180)<input id="stecFlightLon" type="number" min="-180" max="180" step="0.001" placeholder="e.g. 77.2090" style="width:100%"></label>
+  <label>Search radius (nautical miles)<select id="stecFlightRadius" style="width:100%"><option>10</option><option selected>25</option><option>50</option><option>100</option><option>150</option><option>250</option></select></label>
+ </div>
+ <div class="row" style="margin-top:10px"><button class="btn primary" onclick="stecFlightFetch()">↻ Fetch real aircraft reports</button><button class="btn" onclick="stecFlightExport('json')">Export raw JSON</button><button class="btn" onclick="stecFlightExport('csv')">Export aircraft CSV</button><a class="btn" href="https://api.adsb.lol/docs" target="_blank" rel="noopener">API schema ↗</a></div>
+ <p class="small muted" id="stecFlightStatus" style="margin:9px 0">Enter a geographic centre and query radius. No aircraft are preloaded or simulated.</p>
+ <div class="kpis"><div class="kpi"><b>Aircraft returned</b><br><span class="big" id="stecFlightCount">—</span></div><div class="kpi"><b>API reference time (UTC)</b><br><span id="stecFlightApiTime">—</span></div><div class="kpi"><b>STEC retrieval time (UTC)</b><br><span id="stecFlightFetchTime">—</span></div><div class="kpi"><b>Position age range</b><br><span id="stecFlightAge">—</span></div></div>
+ <div class="fieldcard" style="margin-top:12px"><h3>What each aircraft field means</h3><div class="small"><b>ICAO hex:</b> 24-bit aircraft transponder address (not a flight number). <b>Callsign:</b> transmitted flight identification; may be blank. <b>Latitude / longitude:</b> last reported aircraft position in WGS‑84 degrees. <b>Altitude:</b> barometric altitude in feet, or “ground”; geometric altitude may be a separate field. <b>Ground speed:</b> knots. <b>Track:</b> direction over ground in degrees clockwise from true north. <b>Vertical rate:</b> feet per minute. <b>seen_pos:</b> seconds since the position was received by the network. Missing fields are not estimated by STEC.</div></div>
+ <div class="fieldcard" style="margin-top:12px"><h3>Returned aircraft records</h3><div style="overflow:auto"><table class="data-table" style="min-width:950px"><thead><tr><th>Callsign / ICAO</th><th>Position</th><th>Baro altitude</th><th>Ground speed</th><th>Track</th><th>Vertical rate</th><th>Position age</th><th>Aircraft type</th></tr></thead><tbody id="stecFlightRows"><tr><td colspan="8">No live aircraft response yet.</td></tr></tbody></table></div></div>
+ <div class="fieldcard" style="margin-top:12px"><h3>Data quality & scientific interpretation</h3><pre id="stecFlightQA">No response to audit. After a successful request, STEC reports missing coordinates, duplicate ICAO identifiers, stale position reports and field coverage. These checks do not certify instrument accuracy.</pre></div>
+ <details class="fieldcard" style="margin-top:12px"><summary>Raw provider response / provenance</summary><pre id="stecFlightRaw">No response retained.</pre></details>
+ <p class="small muted" style="margin-top:10px">Source: adsb.lol public ADS-B/MLAT API. Reports depend on aircraft transmissions, receiver coverage, network latency and provider filtering. ADS-B positions may be aircraft-derived GNSS; MLAT/TIS-B reports have different provenance. API availability and rate limits apply. Data licence: ODbL 1.0; review provider terms before redistributing derived datasets.</p>
+</div>
+<div class="card" id="stecScientificIntegrity" style="border:1px solid #347ca2">
+ <h2>🧾 Scientific Integrity & Data Provenance Standard</h2><p class="small warn"><b>Evidence mode:</b> no fabricated aircraft/weather/satellite observations are inserted. Virtual hardware indicators are software estimates. Numerical curves are explicitly identified as model outputs. No synthetic demo dataset is offered in the data-analysis workspace.</p>
+ <p class="muted">This layer distinguishes source measurements from catalogue metadata, derived calculations, literature records and simulations. A green “LIVE” status means the source request succeeded; it does not mean the underlying observation happened at the retrieval time.</p>
+ <div class="grid"><div class="fieldcard"><h3>Evidence classes</h3><ul><li><b>OBSERVATION:</b> instrument/receiver observation with source timestamp and units.</li><li><b>CATALOGUE:</b> metadata describing datasets, missions or objects; not a pixel/physical measurement.</li><li><b>LITERATURE:</b> publication metadata or paper content; not independent observational evidence.</li><li><b>DERIVED:</b> value calculated by STEC from source fields; method and inputs must be stated.</li><li><b>SIMULATION:</b> output of an explicit model; never displayed as measured reality.</li></ul></div><div class="fieldcard"><h3>Minimum audit questions</h3><ul><li>Who operates the source and what is the official endpoint?</li><li>What physical quantity is measured, in which unit and reference frame?</li><li>When was it observed, and when did STEC retrieve it?</li><li>What calibration, quality flags and uncertainty are provided?</li><li>Can the raw payload and exact query be exported and independently repeated?</li><li>Are licensing, missing data and selection effects documented?</li></ul></div></div>
+ <div class="fieldcard" style="margin-top:10px"><h3>Scientific use notice</h3><p class="small">STEC is a research-support prototype. Its outputs are not automatically peer-reviewed, calibrated, certified or publication-ready. Validate data against provider documentation, preserve original files, cite the dataset DOI/version, assess uncertainty and obtain independent review before using results in a scientific publication or operational decision.</p></div>
+</div>
+</div>
 </section>
 <section class="page" id="evidence">
 <div class="card"><div class="research-hero"><div class="tag">STEC SCIENTIFIC EVIDENCE PIPELINE</div><div class="tag">NASA / GWOSC / SCIENTIFIC ARCHIVES</div><h1>STEC Scientific Evidence Chain</h1><p>Public scientific source data can enter STEC, be preserved as raw evidence, processed by the STEC Data Engine, analyzed with explicit mathematical models, checked for validation/error, and stored as a research result. External measurements remain attributed to their original source; STEC records the analysis performed on them.</p></div></div>
@@ -425,17 +566,17 @@ Raw records — preserved when available</pre></div>
 <section class="page" id="online">
 <div class="card"><div class="research-hero"><div class="tag">ONLINE STEC COMPUTER ONLINE CONTROL ROOM</div><div class="tag">BROWSER COMPUTER</div><div class="tag">REAL DATA REPLAY</div><h1>Online STEC Computer — Run, Observe, Analyze</h1><p>The complete browser-based STEC Computer can be operated online. Public scientific datasets, research records and simulated experiments enter one analysis flow. Browser data persists on this computer; multi-device synchronization requires an authenticated backend.</p></div></div>
 <div class="kpis"><div class="kpi">Online Sources<br/><span class="big" id="onlineSources">0</span></div><div class="kpi">Records Stored<br/><span class="big" id="onlineRecords">0</span></div><div class="kpi">Last Sync<br/><span class="big small" id="onlineSync">Never</span></div><div class="kpi">Compute Mode<br/><span class="big small" id="computeMode">Detecting…</span></div></div>
-<div class="card"><h2>STEC Computer Online Mission Control</h2><div class="row"><select id="onlineMission"><option value="scientific">Scientific Simulation</option><option value="aiphysics">AI + Physics</option><option value="digitaltwin">Digital Twin</option><option value="space">Space Research</option><option value="photonic">Photonic Computing</option><option value="field">Real-Time Field Engine</option><option value="schedule">Autonomous Scheduling</option></select><button class="btn primary" onclick="startOnlineMission()">▶ Start Computer</button><button class="btn" onclick="pauseOnlineMission()">Ⅱ Pause</button><button class="btn" onclick="stopOnlineMission()">■ Stop</button><button class="btn" onclick="syncAllOnline()">↻ Fetch Real Data</button><button class="btn" onclick="exportOnlineData()">Export Dataset</button></div><div class="online-console" style="margin-top:12px"><div class="metric-grid"><div class="metric"><b>STATE</b><span id="onlineState">READY</span></div><div class="metric"><b>STEP</b><span id="onlineStep">0</span></div><div class="metric"><b>THROUGHPUT</b><span id="onlineThroughput">0</span></div><div class="metric"><b>ERROR</b><span id="onlineError">0%</span></div></div><div class="signal" id="onlineSignal" style="margin-top:12px"></div><div class="online-screen" id="onlineScreen" style="margin-top:10px">STEC Computer online computer ready. Select a research mission and press Start Computer.</div></div></div>
+<div class="card"><h2>STEC Computer Online Mission Control</h2><div class="row"><select id="onlineMission"><option value="scientific">Scientific Simulation</option><option value="aiphysics">AI + Physics</option><option value="digitaltwin">Digital Twin</option><option value="space">Space Research</option><option value="photonic">Photonic Computing</option><option value="field">Real-Time Field Engine</option><option value="schedule">Autonomous Scheduling</option></select><button class="btn primary" onclick="startOnlineMission()">▶ Start Computer</button><button class="btn" onclick="pauseOnlineMission()">Ⅱ Pause</button><button class="btn" onclick="stopOnlineMission()">■ Stop</button><button class="btn" onclick="syncAllOnline()">↻ Fetch Real Data</button><button class="btn" onclick="exportOnlineData()">Export Dataset</button></div><div class="online-console" style="margin-top:12px"><div class="metric-grid"><div class="metric"><b>STATE</b><span id="onlineState">READY</span></div><div class="metric"><b>STEP</b><span id="onlineStep">0</span></div><div class="metric"><b>WORKFLOW STEPS</b><span id="onlineThroughput">0</span></div><div class="metric"><b>PHYSICAL ERROR</b><span id="onlineError">Not measured</span></div></div><div class="signal" id="onlineSignal" style="margin-top:12px"></div><div class="online-screen" id="onlineScreen" style="margin-top:10px">STEC Computer online computer ready. Select a research mission and press Start Computer.</div></div></div>
 <div class="card"><h2>Research Flow</h2><div class="flow"><span>1. QUESTION</span><i>→</i><span>2. CONDITIONS</span><i>→</i><span>3. REAL / STORED DATA</span><i>→</i><span>4. MODEL</span><i>→</i><span>5. RUN</span><i>→</i><span>6. COMPARE</span><i>→</i><span>7. ERROR</span><i>→</i><span>8. THOUGHT</span><i>→</i><span>9. SAVE</span></div></div>
 <div class="card"><h2>Online Compute Architecture</h2><div class="node-map"><div class="node active"><b>DATA INGEST</b>Public APIs + stored records</div><div class="node"><b>VALIDATION</b>Units, missing values, provenance</div><div class="node"><b>MODEL ENGINE</b>Numerical / rule / AI-inspired</div><div class="node"><b>PARALLEL LANE</b>WebGPU when supported; CPU fallback</div><div class="node"><b>DIGITAL TWIN</b>Mirror + what-if parameters</div><div class="node"><b>ANALYSIS</b>Error, sensitivity, comparison</div><div class="node"><b>RESEARCH THOUGHT</b>Evidence-based working hypothesis</div><div class="node"><b>REPLAY</b>Run the stored experiment again</div><div class="node"><b>RECORD</b>Immutable-style timestamped browser record</div></div></div>
 <div class="card"><h2>Live Research Activity</h2><div class="activity-stream" id="onlineActivity"></div></div>
 <div class="card"><h2>Real Data Panels</h2><div class="grid" id="onlinePanels"><div class="fieldcard" id="onlineGWOSC"><h3>GWOSC</h3><p class="muted">Not synced yet.</p></div><div class="fieldcard" id="onlineExoplanet"><h3>NASA Exoplanet Archive</h3><p class="muted">Not synced yet.</p></div><div class="fieldcard" id="onlineNASA"><h3>NASA DONKI</h3><p class="muted">Not synced yet.</p></div><div class="fieldcard" id="onlineOpenAlex"><h3>OpenAlex Research Activity</h3><p class="muted">Not synced yet.</p></div></div></div>
-<div class="card"><h2>Complete Stored Data Inspector</h2><div class="row"><button class="btn" onclick="openLatestOnlineRecord()">Open Latest Record</button><button class="btn" onclick="clearOnlineData()">Clear Cache</button></div><pre class="data-inspector" id="onlineStore">No online records stored.</pre></div>
+
 </section>
 
 <section id="scientist" class="page">
  <div class="card" style="border:1px solid #3b9bc6;background:linear-gradient(145deg,#081a2b,#050a12)">
-  <div class="sat-live"><span class="pulse-dot"></span> STEC SCIENTIST WORKBENCH · V7.0</div>
+  <div class="sat-live"><span class="pulse-dot"></span> STEC SCIENTIST WORKBENCH</div>
   <h2 style="margin:8px 0">🔬 Reproducibility, Quality Control & Research Protocols</h2>
   <p class="muted">A research workflow layer for dataset inspection, provenance manifests, quality-control reports, reproducible export bundles and preregistered study plans. Automated checks flag issues for review; they do not certify scientific validity.</p>
   <div class="row"><button class="btn primary" onclick="sciConnect()">↻ Check Backend</button><button class="btn" onclick="sciLoadDatasets()">Load Datasets</button><span class="source-chip" id="sciConnection">NOT CHECKED</span></div>
@@ -464,6 +605,133 @@ Raw records — preserved when available</pre></div>
  </div><p class="muted small">STEC quality reports are automated screening aids. A human domain expert must validate every scientific interpretation.</p></div>
 </section>
 
+
+
+<section class="page" id="mission">
+ <div class="research-hero"><span class="tag">STEC V8 · LIVE SCIENCE HUB</span><h1>Live Satellite & Scientific Intelligence</h1><p>Connect to public scientific APIs, discover satellite observations, retrieve current orbital elements, inspect Earth-system signals and preserve exact source provenance. No synthetic records are inserted into live feeds.</p><div class="flow"><span>OFFICIAL API</span><i>→</i><span>FETCH</span><i>→</i><span>VALIDATE</span><i>→</i><span>ANALYSE</span><i>→</i><span>3D / EXPORT</span><i>→</i><span>REPLAY</span></div></div>
+ <div class="kpis" style="margin-top:12px"><div class="hub-metric"><b>LIVE SOURCES CONNECTED</b><strong id="hubConnected">0</strong></div><div class="hub-metric"><b>REAL RECORDS FETCHED</b><strong id="hubRecords">0</strong></div><div class="hub-metric"><b>LAST FETCH (UTC)</b><strong id="hubLast" style="font-size:13px">Never</strong></div><div class="hub-metric"><b>ORBITAL OBJECTS</b><strong id="hubSatCount">0</strong></div></div>
+ <div class="card"><h2>01 · Official API Mission Control</h2><p class="hub-note">Each action makes a live HTTP request. Status is updated only after a real response. Some services expose public metadata but require a provider account/token to download protected science files.</p>
+  <div class="grid">
+   <div class="hub-section"><h3>NASA Earthdata — CMR</h3><p class="hub-note">Public search of NASA Earth-observation collection metadata. Data-file downloads may require Earthdata Login.</p><div class="hub-field"><label>Satellite / sensor / keyword</label><input id="hubCmrQuery" value="Sentinel-2"/></div><div class="row" style="margin-top:8px"><button class="btn primary" onclick="hubFetchCMR()">Search NASA CMR</button><span id="hubCmrStatus" class="api-status">NOT FETCHED</span></div><small><a href="https://cmr.earthdata.nasa.gov/search/site/docs/search/api.html" target="_blank" rel="noopener">Official API documentation</a></small></div>
+   <div class="hub-section"><h3>Copernicus Sentinel — STAC</h3><p class="hub-note">Search Sentinel-1/2/3 catalogue metadata by area, time and cloud cover. Product asset access can require Copernicus authentication.</p><div class="hub-field"><label>Collection</label><select id="hubStacCollection"><option value="sentinel-2-l2a">Sentinel-2 L2A</option><option value="sentinel-1-grd">Sentinel-1 GRD</option><option value="sentinel-3-olci-l1-efr">Sentinel-3 OLCI</option></select></div><div class="row" style="margin-top:8px"><button class="btn primary" onclick="hubFetchSTAC()">Search Copernicus STAC</button><span id="hubStacStatus" class="api-status">NOT FETCHED</span></div><small><a href="https://documentation.dataspace.copernicus.eu/APIs/STAC.html" target="_blank" rel="noopener">Official STAC documentation</a></small></div>
+   <div class="hub-section"><h3>CelesTrak — Satellite Orbit Data</h3><p class="hub-note">Fetches current public GP/TLE orbital elements. 3D positions are calculated from fetched orbital elements, not fabricated coordinates.</p><div class="hub-field"><label>Satellite group</label><select id="hubSatGroup"><option value="stations">Space stations</option><option value="weather">Weather satellites</option><option value="earthres">Earth resources</option><option value="science">Science satellites</option><option value="active">Active satellites (large response)</option></select></div><div class="row" style="margin-top:8px"><button class="btn primary" onclick="hubFetchSatellites()">Fetch current orbit data</button><span id="hubSatStatus" class="api-status">NOT FETCHED</span></div><small><a href="https://celestrak.org/NORAD/documentation/gp-data-formats.php" target="_blank" rel="noopener">Official GP data formats</a></small></div>
+   <div class="hub-section"><h3>USGS — Earthquake Events</h3><p class="hub-note">Real earthquake GeoJSON events from the USGS FDSN service.</p><div class="hub-field"><label>Magnitude threshold</label><select id="hubQuakeMag"><option value="2.5">M2.5+</option><option value="4.5">M4.5+</option><option value="5.5">M5.5+</option></select></div><div class="row" style="margin-top:8px"><button class="btn primary" onclick="hubFetchQuakes()">Fetch last 7 days</button><span id="hubQuakeStatus" class="api-status">NOT FETCHED</span></div><small><a href="https://earthquake.usgs.gov/fdsnws/event/1/" target="_blank" rel="noopener">Official USGS API</a></small></div>
+   <div class="hub-section"><h3>NASA DONKI — Space Weather</h3><p class="hub-note">Coronal mass ejections and solar flare events. NASA DEMO_KEY is rate-limited; enter your own key for regular use.</p><div class="hub-field"><label>NASA API key (optional)</label><input id="hubNasaKey" type="password" autocomplete="off" placeholder="DEMO_KEY or your api.nasa.gov key"/></div><div class="row" style="margin-top:8px"><button class="btn primary" onclick="hubFetchDONKI()">Fetch CME events (30 days)</button><span id="hubDonkiStatus" class="api-status">NOT FETCHED</span></div><small><a href="https://api.nasa.gov/" target="_blank" rel="noopener">NASA API key / documentation</a></small></div>
+   <div class="hub-section"><h3>Open-Meteo — Atmosphere</h3><p class="hub-note">Current forecast model fields for a coordinate. No API key required for the public non-commercial endpoint.</p><div class="row"><div class="hub-field" style="flex:1"><label>Latitude</label><input id="hubLat" type="number" step="any" value="27.4924"/></div><div class="hub-field" style="flex:1"><label>Longitude</label><input id="hubLon" type="number" step="any" value="77.6737"/></div></div><div class="row" style="margin-top:8px"><button class="btn primary" onclick="hubFetchWeather()">Fetch atmospheric data</button><span id="hubWeatherStatus" class="api-status">NOT FETCHED</span></div><small><a href="https://open-meteo.com/en/docs" target="_blank" rel="noopener">Official API documentation</a></small></div>
+   <div class="hub-section"><h3>NOAA SWPC — Solar Wind / Space Weather</h3><p class="hub-note">Operational public solar-wind magnetic-field feed. The provider may switch the active spacecraft source; inspect source/active fields and quality notes.</p><div class="row" style="margin-top:8px"><button class="btn primary" onclick="hubFetchNOAA()">Fetch NOAA solar-wind data</button><span id="hubNoaaStatus" class="api-status">NOT FETCHED</span></div><small><a href="https://www.spaceweather.gov/content/data-access" target="_blank" rel="noopener">Official NOAA data access</a></small></div>
+   <div class="hub-section"><h3>NASA GIBS — Satellite Earth Imagery</h3><p class="hub-note">Live request to NASA's Global Imagery Browse Services. This is a rendered satellite image layer, not raw Level-1/Level-2 pixel files.</p><div class="hub-field"><label>Imagery date (UTC)</label><input id="hubGibsDate" type="date" value="2026-12-25"/></div><div class="hub-field"><label>Layer</label><select id="hubGibsLayer"><option value="MODIS_Terra_CorrectedReflectance_TrueColor">MODIS Terra True Color</option><option value="MODIS_Aqua_CorrectedReflectance_TrueColor">MODIS Aqua True Color</option></select></div><div class="row" style="margin-top:8px"><button class="btn primary" onclick="hubFetchGIBS()">Load NASA imagery</button><span id="hubGibsStatus" class="api-status">NOT FETCHED</span></div><small><a href="https://nasa-gibs.github.io/gibs-api-docs/" target="_blank" rel="noopener">Official GIBS API docs</a></small></div>
+  </div>
+  <div class="row" style="margin-top:12px"><button class="btn primary" onclick="hubFetchAll()">↻ Run all public feeds</button><button class="btn" onclick="hubExportAll()">Export all fetched source records (JSON)</button><button class="btn" onclick="hubClear()">Clear live cache</button></div>
+ </div>
+ <div class="card"><h2>02 · NASA Satellite Imagery Viewer</h2><p class="hub-note">The map image below is fetched directly from NASA GIBS. The selected layer and date are displayed as part of its provenance. It is a visualization service and should not be treated as a calibrated raw science product.</p><img id="hubGibsImage" alt="NASA GIBS satellite imagery will appear after a successful request" style="display:block;width:100%;max-height:520px;object-fit:contain;background:#020812;border:1px solid #25435e;border-radius:10px"/><p class="hub-note" id="hubGibsNote">No NASA GIBS image loaded.</p></div>
+ <div class="card"><h2>03 · Satellite Digital Sky — 3D Orbital View</h2><p class="hub-note">Fetch CelesTrak orbital elements first. If the 3D library cannot load, the panel reports the limitation rather than showing a fake satellite scene. Orbital propagation is an approximate SGP4 visualization and is not an operational collision-avoidance product.</p><div class="row"><span id="hub3dStatus" class="api-status">WAITING FOR ORBITAL DATA</span><button class="btn" onclick="hubRenderGlobe()">Render / refresh 3D view</button></div><canvas id="stecGlobe"></canvas><div class="hub-note" id="hubGlobeNote">No live orbital elements loaded. Press “Fetch current orbit data” above.</div><div class="hub-section"><h3>Fetched satellite records</h3><div style="overflow:auto;max-height:220px"><table class="hub-table"><thead><tr><th>Name</th><th>NORAD ID</th><th>Epoch (UTC)</th><th>Inclination</th><th>Mean motion</th></tr></thead><tbody id="hubSatTable"><tr><td colspan="5">No satellite records loaded.</td></tr></tbody></table></div></div></div>
+ <div class="card"><h2>04 · Real API Data Inspector & Provenance</h2><div class="grid" id="hubSourceCards"><div class="fieldcard">No API responses yet. Run a source search above.</div></div><h3 style="margin-top:15px">Selected raw API response</h3><pre class="hub-console" id="hubRaw">No source response selected.</pre></div>
+ <div class="card"><h2>05 · Scientific Interpretation (Evidence-led)</h2><p class="hub-note">This built-in engine computes transparent quality checks and plain-language observations from fetched payloads. It is not represented as a generative AI model. A real LLM-assisted interpretation service needs a secure server-side endpoint and secret management; do not paste private API keys into a public static HTML file.</p><div class="row"><button class="btn primary" onclick="hubInterpret()">Interpret fetched evidence</button><button class="btn" onclick="hubExportInterpretation()">Export interpretation + provenance</button></div><pre class="hub-console" id="hubInterpretOut">Awaiting real API records.</pre><div class="hub-section"><h3>Optional secured AI backend</h3><p class="hub-note">When you deploy a backend you control, enter its HTTPS endpoint here. The browser sends only the selected evidence bundle; the backend should hold any model credentials. No endpoint is prefilled or assumed.</p><div class="hub-field"><label>Your secured interpretation endpoint</label><input id="hubAiEndpoint" type="url" placeholder="https://your-domain.example/api/interpret"/></div><div class="row" style="margin-top:8px"><button class="btn" onclick="hubCallAIBackend()">Send evidence to my backend</button><span id="hubAiStatus" class="api-status">NOT CONFIGURED</span></div><pre class="hub-console" id="hubAiOut">No AI backend configured.</pre></div></div>
+ <div class="card"><h2>06 · Large Dataset Processing Engine</h2><p class="hub-note">Streaming CSV processor: reads file slices in a Web Worker, updates online statistics without loading the full file into the page's main thread. It supports quoted commas and escaped quotes; embedded newlines inside quoted CSV cells are not supported in this first engine. Very large files remain limited by browser/device storage and available memory.</p><div class="row"><input id="hubBigFile" type="file" accept=".csv,text/csv"/><button class="btn primary" onclick="hubProcessLargeCSV()">Process large CSV in chunks</button><span id="hubBigStatus" class="api-status">READY</span></div><pre class="hub-console" id="hubBigOut">Choose a CSV file. No sample data are loaded automatically.</pre></div>
+ <div class="card"><h2>07 · Reproducible Experiment Runner</h2><p class="hub-note">Save a timestamped experiment manifest with source snapshot hashes, exact parameters, software version, algorithm name, random seed and output hash. Reproducibility is limited by upstream data revisions and browser/runtime differences; raw API responses are retained in the export bundle.</p><div class="grid"><div class="hub-field"><label>Experiment title</label><input id="hubExpTitle" value="Satellite observation metadata analysis"/></div><div class="hub-field"><label>Research question</label><input id="hubExpQuestion" placeholder="What relationship or property will be examined?"/></div><div class="hub-field"><label>Method / parameters</label><textarea id="hubExpMethod" rows="3" placeholder="Selection, filters, equations, thresholds, units, validation..."></textarea></div><div class="hub-field"><label>Random seed (if used)</label><input id="hubExpSeed" type="number" value="20261226"/></div></div><div class="row"><button class="btn primary" onclick="hubSaveExperiment()">Create reproducibility manifest</button><button class="btn" onclick="hubExportExperiments()">Export experiment archive</button></div><pre class="hub-console" id="hubExpOut">No experiment manifest created.</pre></div> <div class="card" id="hubMissionIntelligence">
+  <h2>08 · Mission Identity Audit & Scheduled Observation</h2>
+  <p class="hub-note">This layer adds an evidence-bounded identity audit and a browser-session refresh routine. Satellite identity fields are shown only when a provider actually supplies them. CelesTrak GP/TLE records contain orbital elements, not a verified operator, country, or instrument registry; those fields are explicitly marked unavailable rather than guessed.</p>
+  <div class="grid">
+   <div class="hub-field"><label for="hubMissionPick">Fetched satellite record</label><select id="hubMissionPick"><option value="">Fetch CelesTrak orbital elements first</option></select></div>
+   <div class="hub-field"><label>Mission identity evidence</label><button class="btn primary" onclick="hubBuildMissionAudit()">Build identity audit</button></div>
+  </div>
+  <pre class="hub-console" id="hubMissionAudit">No satellite selected. Fetch CelesTrak data, then build an audit.</pre>
+  <div class="hub-section">
+   <h3>Session-based automatic refresh</h3>
+   <p class="hub-note">While this page remains open, the routine re-runs the existing public-feed workflow at the selected interval. It does not run in the background after the tab is closed, does not create a cloud archive, and stops when you press Stop.</p>
+   <div class="row"><div class="hub-field"><label for="hubRoutineInterval">Refresh interval</label><select id="hubRoutineInterval"><option value="15">Every 15 minutes</option><option value="30" selected>Every 30 minutes</option><option value="60">Every 60 minutes</option></select></div><button class="btn primary" id="hubRoutineStart" onclick="hubStartRoutine()">Start scheduled routine</button><button class="btn" onclick="hubStopRoutine()">Stop routine</button><span class="api-status" id="hubRoutineStatus">STOPPED</span></div>
+   <pre class="hub-console" id="hubRoutineLog">No scheduled run started.</pre>
+  </div>
+ </div>
+</section>
+
+<section class="page" id="studio">
+ <div class="studio-hero card">
+  <div class="tag">STEC · SCIENTIFIC DATA INTELLIGENCE WORKBENCH</div>
+  <h1>Data Intelligence Studio</h1>
+  <p class="muted">Import a real CSV, JSON or GeoJSON dataset and inspect its structure, quality, distributions, outliers and correlations. Analysis runs locally in this browser; source files are not uploaded by this module.</p>
+  <div class="flow"><span>IMPORT</span><i>→</i><span>PROFILE</span><i>→</i><span>QUALITY CONTROL</span><i>→</i><span>STATISTICS</span><i>→</i><span>VISUALISE</span><i>→</i><span>EXPORT</span></div>
+ </div>
+ <div class="card" id="stecUnifiedArchiveCard">
+  <h2>Research Archive</h2>
+  <p class="muted">Unified local archive: STEC activity logs, public API snapshots, advanced-source responses, scientific evidence records, satellite-observation metadata, and NEUTRINO-X runs. These are distinct scientific record types consolidated into one archive view, not duplicated archive panels. Original records are retained with their source metadata, timestamps, and provenance wherever supplied. Satellite image files themselves are not embedded in this metadata archive; the original provider URL and retrieval details are recorded.</p>
+  <div class="row"><button class="btn primary" onclick="renderUnifiedArchive()">↻ Refresh Archive</button><button class="btn" onclick="exportUnifiedArchive()">Export Archive JSON</button></div>
+  <div class="kpis" style="margin-top:12px"><div class="kpi">Record groups<br><span class="big" id="uaGroups">—</span></div><div class="kpi">Total records<br><span class="big" id="uaTotal">—</span></div><div class="kpi">Last refresh<br><span class="big small" id="uaUpdated">—</span></div></div>
+  <pre class="data-inspector" id="uaSummary">Press Refresh Archive to inspect stored research records. No records are fabricated.</pre>
+ </div>
+ <div class="card">
+  <h2>01 · Dataset intake</h2>
+  <div class="studio-drop" id="studioDrop">
+   <h3 style="margin:0 0 8px">Drop a dataset here</h3>
+   <p class="muted">or select a local file · CSV, JSON, GeoJSON · maximum 25 MB</p>
+   <input id="studioFile" type="file" accept=".csv,.json,.geojson,application/json,text/csv"/>
+   <div class="studio-controls" style="justify-content:center;margin-top:12px">
+    <button class="btn primary" onclick="studioLoadFile()">Load &amp; inspect dataset</button>
+    
+    <button class="btn" onclick="studioReset()">Reset workspace</button>
+   </div>
+   <p class="studio-note" id="studioIntakeStatus">No dataset loaded. Demo data are synthetic and will be labelled as such.</p>
+  </div>
+  <div class="studio-controls" style="margin-top:12px">
+   <label>Dataset title <input id="studioTitle" placeholder="e.g. USGS earthquake sample" size="28"/></label>
+   <label>Source URL / DOI <input id="studioSource" placeholder="Paste official source link" size="34"/></label>
+   <label>Units / notes <input id="studioUnits" placeholder="Units, filters, caveats" size="25"/></label>
+  </div>
+ </div>
+ <div class="card">
+  <h2>02 · Dataset overview</h2>
+  <div class="studio-stat-grid">
+   <div class="studio-stat"><b>Rows</b><strong id="studioRows">—</strong></div>
+   <div class="studio-stat"><b>Columns</b><strong id="studioCols">—</strong></div>
+   <div class="studio-stat"><b>Numeric fields</b><strong id="studioNumeric">—</strong></div>
+   <div class="studio-stat"><b>Missing cells</b><strong id="studioMissing">—</strong></div>
+   <div class="studio-stat"><b>Duplicate rows</b><strong id="studioDuplicates">—</strong></div>
+   <div class="studio-stat"><b>Dataset fingerprint</b><strong id="studioHash" style="font-size:13px">—</strong></div>
+  </div>
+  <div class="grid" style="margin-top:12px">
+   <div class="fieldcard"><h3>Field dictionary</h3><div id="studioSchema" class="small muted">Load a dataset to infer field types.</div></div>
+   <div class="fieldcard"><h3>Quality-control findings</h3><div id="studioQC" class="small muted">No checks run yet.</div></div>
+  </div>
+ </div>
+ <div class="card">
+  <h2>03 · Filter &amp; inspect records</h2>
+  <div class="studio-controls">
+   <select id="studioFilterField"><option value="">Choose field</option></select>
+   <select id="studioFilterOp"><option value="contains">contains</option><option value="equals">equals</option><option value="gt">greater than</option><option value="gte">at least</option><option value="lt">less than</option><option value="lte">at most</option><option value="missing">is missing</option><option value="present">is present</option></select>
+   <input id="studioFilterValue" placeholder="Filter value"/>
+   <button class="btn primary" onclick="studioApplyFilter()">Apply filter</button>
+   <button class="btn" onclick="studioClearFilter()">Clear filter</button>
+   <span class="studio-pill" id="studioFilterCount">0 visible</span>
+  </div>
+  <div class="studio-table-wrap" style="margin-top:12px"><table class="studio-table"><thead id="studioTableHead"></thead><tbody id="studioTableBody"><tr><td>Load a dataset to preview records.</td></tr></tbody></table></div>
+  <p class="studio-note">Preview is limited to the first 100 visible records. Filtering and exports use the full in-memory dataset.</p>
+ </div>
+ <div class="grid">
+  <div class="card"><h2>04 · Descriptive statistics</h2><div class="studio-controls"><select id="studioStatsField"></select><button class="btn primary" onclick="studioDescribe()">Calculate statistics</button></div><div id="studioStats" class="small muted" style="margin-top:10px">Choose a numeric field.</div></div>
+  <div class="card"><h2>05 · Distribution explorer</h2><div class="studio-controls"><select id="studioChartField"></select><button class="btn primary" onclick="studioHistogram()">Plot histogram</button></div><canvas id="studioChart" width="760" height="300" style="width:100%;margin-top:10px"></canvas><p class="studio-note" id="studioChartNote">A histogram is a descriptive view of the selected numeric column.</p></div>
+ </div>
+ <div class="card">
+  <h2>06 · Correlation &amp; anomaly screening</h2>
+  <div class="studio-controls"><button class="btn primary" onclick="studioCorrelations()">Calculate Pearson correlations</button><button class="btn" onclick="studioOutliers()">Run IQR outlier screen</button></div>
+  <div class="grid" style="margin-top:10px"><div class="fieldcard"><h3>Strongest numeric relationships</h3><div id="studioCorr" class="small muted">No correlations calculated.</div></div><div class="fieldcard"><h3>IQR outlier screen</h3><div id="studioOutlier" class="small muted">No outlier screen run.</div></div></div>
+  <p class="studio-warning studio-note">Correlation is not causation. IQR flags are exploratory candidates, not proof of errors or physical anomalies. Check instrument calibration, selection effects, units and uncertainty before interpretation.</p>
+ </div>
+ <div class="card">
+  <h2>07 · Reproducible export</h2>
+  <div class="studio-controls">
+   <button class="btn primary" onclick="studioExportCSV()">Export filtered CSV</button>
+   <button class="btn" onclick="studioExportJSON()">Export analysis JSON</button>
+   <button class="btn" onclick="studioExportReport()">Export research report</button>
+   <button class="btn" onclick="studioCopyCitation()">Copy dataset citation</button>
+  </div>
+  <pre id="studioReport" style="margin-top:12px;max-height:300px;overflow:auto">The report will include dataset metadata, processing steps, quality checks and calculated results.</pre>
+  <p class="studio-note">All statistics are computed from the imported data in this browser session. The app does not silently replace missing values, normalize units or claim a scientific discovery.</p>
+ </div>
+</section>
+
+
+
+
 </main>
 <script>
 'use strict';
@@ -481,8 +749,8 @@ let activity=JSON.parse(localStorage.getItem('STEC_ACTIVITY')||'[]');
 let researchStore=JSON.parse(localStorage.getItem('STEC_RESEARCH')||'[]');
 let timer=null;
 const $=id=>document.getElementById(id);
-const pages=['dashboard','computer','research','map','future','universe','memory','activity','hardware','paper','evidence','online','advanced','neutrino','scientist'];
-const labels={dashboard:'Dashboard',computer:'Computer',research:'Research',map:'Future Research',spacetime:'Space-Time',quantum:'Quantum',future:'Future Effects',universe:'Universe Activity',memory:'Data/RAM',activity:'Activity',hardware:'Backside',paper:'Research Paper',evidence:'Evidence Chain',online:'Online',advanced:'Advanced',neutrino:'NEUTRINO-X',scientist:'Scientist Lab'};
+const pages=['dashboard','computer','research','map','future','universe','memory','activity','hardware','paper','evidence','online','advanced','neutrino','scientist','studio','mission'];
+const labels={dashboard:'Dashboard',computer:'Computer',research:'Research',map:'Future Research',spacetime:'Space-Time',quantum:'Quantum',future:'Future Effects',universe:'Universe Activity',memory:'Data/RAM',activity:'Activity',hardware:'Backside',paper:'Research Paper',evidence:'Evidence Chain',online:'Online',advanced:'Advanced',neutrino:'NEUTRINO-X',scientist:'Scientist Lab',studio:'Data Intelligence',mission:'Live Science Hub'};
 pages.forEach((p,i)=>{let b=document.createElement('button');b.textContent=labels[p];b.className=i===0?'active':'';b.onclick=()=>showPage(p,b);$('nav').appendChild(b)});
 function showPage(id,btn){document.querySelectorAll('.page').forEach(x=>x.classList.remove('on'));$(id).classList.add('on');document.querySelectorAll('.nav button').forEach(x=>x.classList.remove('active'));btn.classList.add('active');if(id==='online'&&onlineStore.length===0)setTimeout(syncAllOnline,100)}
 function save(){localStorage.setItem('STEC_ACTIVITY',JSON.stringify(activity));localStorage.setItem('STEC_RESEARCH',JSON.stringify(researchStore))}
@@ -558,7 +826,7 @@ function exportActivity(){let blob=new Blob([JSON.stringify({machine:MACHINE,act
 let rot={x:55,z:-8,s:1};function view3d(v){let tr;if(v==='exploded')tr=`translate(-50%,-50%) rotateX(${rot.x}deg) rotateZ(${rot.z}deg) translateZ(100px) scale(${rot.s})`;else if(v==='top')tr=`translate(-50%,-50%) rotateX(0deg) rotateZ(0deg) scale(${rot.s})`;else if(v==='service')tr=`translate(-50%,-50%) rotateX(72deg) rotateZ(18deg) scale(${rot.s})`;else tr=`translate(-50%,-50%) rotateX(${rot.x}deg) rotateZ(${rot.z}deg) scale(${rot.s})`;$('scene').style.transform=tr}
 function reset3d(){rot={x:55,z:-8,s:1};view3d('assembled')}
 let drag=false,lx=0,ly=0;const machine=$('machine');machine.addEventListener('pointerdown',e=>{drag=true;lx=e.clientX;ly=e.clientY;machine.setPointerCapture(e.pointerId)});machine.addEventListener('pointermove',e=>{if(!drag)return;rot.z+=(e.clientX-lx)*.35;rot.x-=(e.clientY-ly)*.25;lx=e.clientX;ly=e.clientY;view3d('assembled')});machine.addEventListener('pointerup',()=>drag=false);machine.addEventListener('wheel',e=>{e.preventDefault();rot.s=Math.max(.55,Math.min(1.5,rot.s-e.deltaY*.001));view3d('assembled')},{passive:false});
-function telemetry(){if(simulationRunning){simulationTime=Math.min(simulationTargetMs/1000,(performance.now()-simulationStartedAt)/1000);}$('simtime').textContent=simulationTime.toFixed(2)+' s';updateMonitor();let used=0;for(let i=0;i<RAM.length;i++)if(RAM[i])used++;let r=used/RAM.length*100;let cpu=CPU.running?Math.min(100,35+CPU.program.length*3+Math.random()*15):Math.min(8,Math.random()*3);$('cpu').textContent=cpu.toFixed(0)+'%';$('ram').textContent=r.toFixed(2)+'%';$('rbar').style.width=r+'%';const ramText=`${used.toLocaleString()} / ${RAM.length.toLocaleString()} bytes`;$('handling').textContent=`STEC CPU: ${CPU.running?'executing '+CPU.op:'idle / waiting'}
+function telemetry(){if(simulationRunning){simulationTime=Math.min(simulationTargetMs/1000,(performance.now()-simulationStartedAt)/1000);}$('simtime').textContent=simulationTime.toFixed(2)+' s';updateMonitor();let used=0;for(let i=0;i<RAM.length;i++)if(RAM[i])used++;let r=used/RAM.length*100;let cpu=CPU.running?Math.min(100,35+CPU.program.length*3):0;$('cpu').textContent=cpu.toFixed(0)+'%';$('ram').textContent=r.toFixed(2)+'%';$('rbar').style.width=r+'%';const ramText=`${used.toLocaleString()} / ${RAM.length.toLocaleString()} bytes`;$('handling').textContent=`STEC CPU: ${CPU.running?'executing '+CPU.op:'idle / waiting'}
 RAM: ${ramText}
 Simulation: ${simulationRunning?'running '+simulationEngine:'stopped'}
 Compute pressure: ${simulationRunning?Math.min(100,((performance.now()-simulationStartedAt)/simulationTargetMs)*100).toFixed(0):'0'}%
@@ -585,12 +853,12 @@ function openResearchFolder(i){
  w.scrollIntoView({behavior:'smooth',block:'start'});
 }
 function researchThought(f,metrics){
- const signal=metrics.error<3?'stable numerical behaviour':metrics.error<10?'moderate model residual':'high residual requiring investigation';
- return `Working thought: the ${f.name} node currently shows ${signal}. The next useful research step is to vary one controlled condition at a time, preserve the raw input dataset, and test whether the observed pattern survives independent runs. This is a hypothesis-generation note, not a discovery claim.`;
+ const signal=metrics.residual_status==='COMPUTED'?'a residual calculated from the stated input data':'no residual has been calculated because this workflow has not run a validated numerical solver on a supplied dataset';
+ return `Working thought: the ${f.name} node currently reports ${signal}. The next useful research step is to load a real source dataset, define the equation and uncertainty model, then calculate and validate residuals. This workflow progress is not an observation or discovery claim.`;
 }
 function runResearchNode(i){
  const f=RESEARCH_FIELDS[i];openResearchFolder(i);const out=$('nodeConsole');let step=0;const steps=['Load research definition','Load/validate conditions','Read stored/public reference data','Execute numerical research model','Calculate residual and sensitivity','Generate reproducible research thought','Store complete research record'];out.textContent='';startSimulation('STEC Computer Research Scope — '+f.name,4200);
- const vals=[];function tick(){if(step>=steps.length){const metrics={error:Number((1+Math.random()*8).toFixed(2)),steps:steps.length,records:onlineStore.length,time:new Date().toISOString()};const thought=researchThought(f,metrics);$('nodeEvidence').innerHTML=`Evidence state: <b>DATA + MODEL SEPARATED</b><br>Reference source: ${escapeHtml(f.source)}<br>Stored online records available: ${onlineStore.length}`;$('nodeThought').textContent=thought;$('nodeHypothesis').textContent='Hypothesis: if the same pattern remains after parameter sweeps, convergence checks and independent reference comparison, it may justify a follow-up experiment.';const rec={id:crypto.randomUUID(),kind:'research-scope',topic:f.name,time:metrics.time,question:f.question,conditions:f.conditions,instruments:f.instruments,source:f.source,query:f.query,metrics,thought,hypothesis:$('nodeHypothesis').textContent,steps:vals,onlineRecordCount:onlineStore.length};storeResearch('research-node',rec);$('nodeData').textContent=JSON.stringify(rec,null,2);endSimulation();return}vals.push({step:step+1,name:steps[step],time:new Date().toISOString(),status:'complete'});out.textContent+=`[${step+1}/${steps.length}] ${steps[step]}
+ const vals=[];function tick(){if(step>=steps.length){const metrics={residual_status:'NOT_COMPUTED',steps:steps.length,records:onlineStore.length,time:new Date().toISOString()};const thought=researchThought(f,metrics);$('nodeEvidence').innerHTML=`Evidence state: <b>DATA + MODEL SEPARATED</b><br>Reference source: ${escapeHtml(f.source)}<br>Stored online records available: ${onlineStore.length}`;$('nodeThought').textContent=thought;$('nodeHypothesis').textContent='Hypothesis: if the same pattern remains after parameter sweeps, convergence checks and independent reference comparison, it may justify a follow-up experiment.';const rec={id:crypto.randomUUID(),kind:'research-scope',topic:f.name,time:metrics.time,question:f.question,conditions:f.conditions,instruments:f.instruments,source:f.source,query:f.query,metrics,thought,hypothesis:$('nodeHypothesis').textContent,steps:vals,onlineRecordCount:onlineStore.length};storeResearch('research-node',rec);$('nodeData').textContent=JSON.stringify(rec,null,2);endSimulation();return}vals.push({step:step+1,name:steps[step],time:new Date().toISOString(),status:'complete'});out.textContent+=`[${step+1}/${steps.length}] ${steps[step]}
 `;step++;setTimeout(tick,480)}tick();
 }
 
@@ -751,7 +1019,7 @@ let onlineMissionTimer=null,onlineMissionState={running:false,paused:false,step:
 const MISSION_LABELS={scientific:'Scientific Simulation',aiphysics:'AI + Physics',digitaltwin:'Digital Twin',space:'Space Research',photonic:'Photonic Computing',field:'Real-Time Field Engine',schedule:'Autonomous Scheduling'};
 function detectComputeMode(){const gpu=navigator.gpu?'WebGPU available':'CPU/WASM fallback';if($('computeMode'))$('computeMode').textContent=gpu?'WebGPU + CPU':'CPU / browser';return gpu}
 function startOnlineMission(){stopOnlineMission(false);onlineMissionState={running:true,paused:false,step:0,mission:$('onlineMission').value,started:new Date().toISOString()};$('onlineState').textContent='RUNNING';$('onlineScreen').textContent='STEC Computer mission started: '+MISSION_LABELS[onlineMissionState.mission]+'\n';onlineMissionTimer=setInterval(tickOnlineMission,160);log('online computer started',{mission:MISSION_LABELS[onlineMissionState.mission]})}
-function tickOnlineMission(){if(!onlineMissionState.running||onlineMissionState.paused)return;onlineMissionState.step++;const step=onlineMissionState.step,mission=MISSION_LABELS[onlineMissionState.mission],throughput=Math.round(250+Math.random()*900),error=(Math.random()*4).toFixed(2);$('onlineStep').textContent=step;$('onlineThroughput').textContent=throughput;$('onlineError').textContent=error+'%';$('onlineScreen').textContent+=`[${new Date().toLocaleTimeString()}] ${mission} | step=${step} | throughput=${throughput} units/s | residual=${error}% | records=${onlineStore.length}\n`;$('onlineScreen').scrollTop=999999;const sig=$('onlineSignal');let h=document.createElement('i');h.style.height=(8+Math.random()*36)+'px';sig.appendChild(h);if(sig.children.length>100)sig.firstChild.remove();if(step%12===0){storeResearch('online-mission',{mission,step,time:new Date().toISOString(),throughput,error:Number(error),storedRecords:onlineStore.length});renderActivity()}}
+function tickOnlineMission(){if(!onlineMissionState.running||onlineMissionState.paused)return;onlineMissionState.step++;const step=onlineMissionState.step,mission=MISSION_LABELS[onlineMissionState.mission];$('onlineStep').textContent=step;$('onlineThroughput').textContent=step;$('onlineError').textContent='Not measured';$('onlineScreen').textContent+=`[${new Date().toLocaleTimeString()}] ${mission} | workflow step=${step} | stored records=${onlineStore.length} | no physical throughput or error measurement\n`;$('onlineScreen').scrollTop=999999;const sig=$('onlineSignal');let h=document.createElement('i');h.style.height=(8+(step%7)*4)+'px';sig.appendChild(h);if(sig.children.length>100)sig.firstChild.remove();if(step%12===0){storeResearch('online-mission',{mission,step,time:new Date().toISOString(),metric_type:'software workflow progress only',storedRecords:onlineStore.length});renderActivity()}}
 function pauseOnlineMission(){onlineMissionState.paused=!onlineMissionState.paused;$('onlineState').textContent=onlineMissionState.paused?'PAUSED':'RUNNING'}
 function stopOnlineMission(logIt=true){if(onlineMissionTimer)clearInterval(onlineMissionTimer);onlineMissionTimer=null;onlineMissionState.running=false;$('onlineState').textContent='READY';if(logIt)log('online computer stopped',{step:onlineMissionState.step})}
 function openLatestOnlineRecord(){const r=onlineStore[0];$('onlineStore').textContent=r?JSON.stringify(r,null,2):'No online records stored.'}
@@ -949,7 +1217,7 @@ const NX_FRONTIERS=[
 {id:'unknown',title:'Unknown Physics Search',level:'FRONTIER',q:'What statistically significant pattern is not adequately explained by the current null model?',physics:'Model comparison, anomaly detection and systematic-error control.',future:'Generate candidate hypotheses without labelling them discoveries.',test:'Blind analysis → anomaly score → null simulation → independent validation.'}
 ];
 function renderNXFrontiers(){const g=$('nxFrontierCards');if(g)g.innerHTML=NX_FRONTIERS.map(f=>`<div class="fieldcard"><h3>${f.title}</h3><p><b>Priority:</b> ${f.level}</p><p>${f.q}</p><button class="btn" onclick="runNeutrinoDomain('${f.id}')">Run Domain</button></div>`).join('');const r=$('nxFrontierGrid');if(r)r.innerHTML=NX_FRONTIERS.slice(0,6).map(f=>`<div class="fieldcard"><h4>${f.title}</h4><p>${f.future}</p></div>`).join('')}
-function runNeutrinoDomain(id){const f=NX_FRONTIERS.find(x=>x.id===id)||NX_FRONTIERS[8];startSimulation('NEUTRINO-X Frontier: '+f.title,1800);const pts=Array.from({length:12},(_,i)=>({x:i,y:Math.exp(-i/7)*(0.7+Math.random()*0.6)}));nxPlot(pts,'Synthetic research-priority curve — '+f.title);$('nxFrontierResult').textContent=`NEUTRINO-X FRONTIER DOMAIN
+function runNeutrinoDomain(id){const f=NX_FRONTIERS.find(x=>x.id===id)||NX_FRONTIERS[8];startSimulation('NEUTRINO-X Frontier: '+f.title,1800);const pts=Array.from({length:12},(_,i)=>({x:i,y:Math.exp(-i/7)}));nxPlot(pts,'Illustrative deterministic model curve — not observational data');$('nxFrontierResult').textContent=`NEUTRINO-X FRONTIER DOMAIN
 
 DOMAIN: ${f.title}
 PRIORITY: ${f.level}
@@ -968,23 +1236,8 @@ ${f.test}
 
 STEC RULE
 This is a computational research target. No discovery is claimed. Any physical claim requires calibrated data, uncertainty analysis, an explicit null hypothesis, statistical correction and independent validation.`;nxStore.last={time:new Date().toISOString(),type:'frontier-domain',domain:id,title:f.title,events:12,candidates:0};nxStore.runs.unshift({time:nxStore.last.time,type:nxStore.last.type,summary:nxStore.last});nxStore.runs=nxStore.runs.slice(0,100);saveNX();endSimulation()}
-function runNeutrinoFrontier(){startSimulation('NEUTRINO-X Complete Frontier Scan',3200);const rows=NX_FRONTIERS.map(f=>({name:f.title,score:.35+Math.random()*.65})).sort((a,b)=>b.score-a.score);nxPlot(rows.map((r,i)=>({x:i,y:r.score})),'Synthetic frontier-planning score');$('nxFrontierResult').textContent=`NEUTRINO-X COMPLETE FRONTIER SCAN
-
-Domains scanned: ${rows.length}
-
-${rows.map((r,i)=>`${i+1}. ${r.name} — ${r.score.toFixed(3)}`).join('\n')}
-
-The score is a research-planning heuristic, not a discovery probability or evidence of new physics.`;nxStore.last={time:new Date().toISOString(),type:'frontier-scan',events:rows.length,candidates:0};nxStore.runs.unshift({time:nxStore.last.time,type:nxStore.last.type,summary:nxStore.last});nxStore.runs=nxStore.runs.slice(0,100);saveNX();endSimulation()}
-function runNeutrinoUnknowns(){startSimulation('NEUTRINO-X Unknown Physics Search',2800);const pts=Array.from({length:10},(_,i)=>({x:i,y:.05+Math.random()*.95}));nxPlot(pts,'Synthetic residual scan — unknown-physics workflow');$('nxFrontierResult').textContent=`UNKNOWN PHYSICS SEARCH
-
-1. Generate null-model residuals
-2. Search for structured deviations
-3. Control detector/systematic effects
-4. Apply statistical correction
-5. Blind re-analysis
-6. Independent dataset validation
-
-The residuals shown are synthetic STEC values and do not represent a real anomaly.`;nxStore.last={time:new Date().toISOString(),type:'unknown-physics-search',events:10,candidates:0};nxStore.runs.unshift({time:nxStore.last.time,type:nxStore.last.type,summary:nxStore.last});nxStore.runs=nxStore.runs.slice(0,100);saveNX();endSimulation()}
+function runNeutrinoFrontier(){startSimulation('NEUTRINO-X Frontier Index',1200);const rows=NX_FRONTIERS.map(f=>({name:f.title}));$('nxFrontierResult').textContent=`NEUTRINO-X FRONTIER INDEX\n\nResearch domains listed: ${rows.length}\n\n${rows.map((r,i)=>`${i+1}. ${r.name}`).join('\n')}\n\nNo random ranking, score, probability or observational result is generated. Load real neutrino event data and define a validated statistical model before calculating any score.`;nxStore.last={time:new Date().toISOString(),type:'frontier-index',domains:rows.length,ranking:'not computed'};nxStore.runs.unshift({time:nxStore.last.time,type:nxStore.last.type,summary:nxStore.last});nxStore.runs=nxStore.runs.slice(0,100);saveNX();endSimulation()}
+function runNeutrinoUnknowns(){startSimulation('NEUTRINO-X Unknown Physics Workflow',1200);$('nxFrontierResult').textContent=`UNKNOWN PHYSICS SEARCH — REAL DATA REQUIRED\n\nNo residual curve or anomaly score is generated because no calibrated observational dataset and null model have been supplied.\n\n1. Import real detector/event data with source and calibration metadata.\n2. Define the null hypothesis and selection cuts.\n3. Calculate residuals from documented equations.\n4. Model detector/systematic effects and uncertainty.\n5. Apply look-elsewhere correction and independent validation.\n\nStatus: WORKFLOW PLAN ONLY — NO OBSERVATION OR DISCOVERY.`;nxStore.last={time:new Date().toISOString(),type:'unknown-physics-workflow',status:'data-required',candidates:0};nxStore.runs.unshift({time:nxStore.last.time,type:nxStore.last.type,summary:nxStore.last});nxStore.runs=nxStore.runs.slice(0,100);saveNX();endSimulation()}
 function exportNeutrinoFrontier(){const report=`STEC NEUTRINO-X FRONTIER RESEARCH REPORT\nGenerated: ${new Date().toISOString()}\n\n${NX_FRONTIERS.map((f,i)=>`${i+1}. ${f.title}\nPriority: ${f.level}\nQuestion: ${f.q}\nPhysics: ${f.physics}\nFuture: ${f.future}\nTest: ${f.test}\n`).join('\n')}\nSCIENTIFIC RULE: computation can explore regimes beyond current observational reach, but cannot replace physical measurement.`;downloadAdv('STEC_NEUTRINO_X_FRONTIER_REPORT.txt',report,'text/plain')}
 
 function runNeutrinoSimulation(){const n=Math.min(10000,Math.max(50,Number($('nxN').value)||500)),scale=Math.max(1,Number($('nxE').value)||100),spread=Math.max(.1,Number($('nxA').value)||1.2);startSimulation('NEUTRINO-X Event Reconstruction',3500);let events=[];for(let i=0;i<n;i++){const energy=Math.max(.01,scale*Math.exp(nxRandn()*0.65));const theta=nxRandn()*spread;const phi=Math.random()*360;events.push({energy,theta,phi,time:i});}const high=events.filter(e=>e.energy>scale*5);const candidates=high.length?Math.min(8,Math.max(1,Math.round(high.length/Math.max(1,n)*100))):0;const bins=Array.from({length:20},(_,i)=>({x:i,y:events.filter(e=>e.energy>=scale*(i/4)&&e.energy<scale*((i+1)/4)).length}));nxPlot(bins,'NEUTRINO-X simulated energy-bin population');nxStore.last={time:new Date().toISOString(),type:'event-simulation',events:n,candidates,meanEnergy:nxMean(events.map(e=>e.energy)),highEnergy:high.length,spread};nxStore.runs.unshift({time:nxStore.last.time,type:nxStore.last.type,summary:nxStore.last});nxStore.runs=nxStore.runs.slice(0,100);saveNX();$('nxResult').textContent=`NEUTRINO-X SIMULATION\nStatus: completed\nEvents: ${n}\nMean simulated energy: ${nxStore.last.meanEnergy.toFixed(2)} TeV\nHigh-energy tail (>5× scale): ${high.length}\nCandidate clusters: ${candidates}\nAngular spread parameter: ${spread}°\n\nIMPORTANT: These are synthetic events generated inside STEC. They are not IceCube observations and are not evidence of a real cosmic source.`;endSimulation()}
@@ -1217,5 +1470,434 @@ async function stecBackendAdvancedAnalyze(){const id=document.getElementById('st
 function stecBackendDownloadCSV(){const id=document.getElementById('stecAnalysisDataset')?.value;if(!id){document.getElementById('stecAnalysisStatus').textContent='Select a dataset first.';return}const url=stecApiUrl('/api/datasets/'+id+'/export.csv');fetch(url,{headers:stecApiKey()?{'X-STEC-API-Key':stecApiKey()}: {},cache:'no-store'}).then(async r=>{if(!r.ok)throw new Error('HTTP '+r.status);const blob=await r.blob(),a=document.createElement('a'),u=URL.createObjectURL(blob);a.href=u;a.download='STEC_dataset_'+id+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(u),1200)}).catch(e=>document.getElementById('stecAnalysisStatus').textContent='CSV export failed: '+e.message)}
 window.addEventListener('load',()=>{setTimeout(()=>{if(typeof stecBackendConnect==='function')stecBackendConnect()},900)},{once:true});
 
+
+/* STEC Data Intelligence Studio v1 — standalone browser-side data profiling */
+let studioData=[],studioFiltered=[],studioHeaders=[],studioMeta=null,studioResults={};
+const studioEl=id=>document.getElementById(id);
+const studioText=(id,v)=>{const e=studioEl(id);if(e)e.textContent=String(v??'')};
+const studioEsc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function studioParseCSV(text){
+ const rows=[];let row=[],cell='',quoted=false;
+ for(let i=0;i<text.length;i++){const c=text[i],n=text[i+1];
+  if(quoted){if(c==='"'&&n==='"'){cell+='"';i++}else if(c==='"')quoted=false;else cell+=c}
+  else if(c==='"')quoted=true;
+  else if(c===','){row.push(cell);cell=''}
+  else if(c==='\n'){row.push(cell.replace(/\r$/,''));rows.push(row);row=[];cell=''}
+  else cell+=c;
+ }
+ if(cell.length||row.length){row.push(cell.replace(/\r$/,''));rows.push(row)}
+ const nonempty=rows.filter(r=>r.some(x=>String(x).trim()!==''));
+ if(!nonempty.length)throw new Error('The CSV file is empty.');
+ const headers=nonempty.shift().map((h,i)=>String(h||`column_${i+1}`).trim());
+ return nonempty.map(r=>Object.fromEntries(headers.map((h,i)=>[h,r[i]??''])));
+}
+function studioNormalizeJSON(obj){
+ if(Array.isArray(obj))return obj;
+ if(obj&&Array.isArray(obj.features))return obj.features.map(f=>({...f.properties,_geometry:f.geometry}));
+ if(obj&&Array.isArray(obj.data))return obj.data;
+ if(obj&&Array.isArray(obj.results))return obj.results;
+ if(obj&&typeof obj==='object')return [obj];
+ throw new Error('JSON must contain an array, a data/results array, or a GeoJSON FeatureCollection.');
+}
+async function studioLoadFile(){
+ const f=studioEl('studioFile')?.files?.[0];if(!f){studioText('studioIntakeStatus','Choose a file first.');return}
+ if(f.size>25*1024*1024){studioText('studioIntakeStatus','File exceeds the 25 MB browser limit.');return}
+ studioText('studioIntakeStatus','Reading '+f.name+'…');
+ try{const raw=await f.text();let rows;
+  if(/\.csv$/i.test(f.name)||f.type==='text/csv')rows=studioParseCSV(raw);
+  else rows=studioNormalizeJSON(JSON.parse(raw));
+  studioSetData(rows,{fileName:f.name,bytes:f.size,format:/\.csv$/i.test(f.name)?'CSV':'JSON',origin:'User-imported local file',raw});
+ }catch(e){studioText('studioIntakeStatus','Could not load file: '+e.message)}
+}
+function studioSetData(rows,meta){
+ if(!Array.isArray(rows)||!rows.length)throw new Error('No records found.');
+ const clean=rows.filter(x=>x&&typeof x==='object'&&!Array.isArray(x));
+ if(!clean.length)throw new Error('Expected records represented as objects.');
+ const keys=[...new Set(clean.flatMap(x=>Object.keys(x)))];
+ studioHeaders=keys;studioData=clean.map(r=>Object.fromEntries(keys.map(k=>[k,r[k]??''])));
+ studioFiltered=studioData.slice();studioMeta={...meta,loadedAt:new Date().toISOString(),rowCount:studioData.length,columns:keys};
+ studioResults={};studioEl('studioTitle').value=studioEl('studioTitle').value||meta.fileName||'Imported dataset';
+ studioText('studioIntakeStatus','Loaded '+studioData.length.toLocaleString()+' records · '+keys.length+' fields · '+meta.origin);
+ studioProfile();studioRenderTable();studioPopulateFields();studioMakeReport();
+}
+function studioIsMissing(v){return v===null||v===undefined||String(v).trim()===''}
+function studioNum(v){if(typeof v==='number'&&Number.isFinite(v))return v;if(typeof v==='string'&&v.trim()!==''&&Number.isFinite(Number(v)))return Number(v);return null}
+function studioQuantile(a,q){if(!a.length)return null;const x=a.slice().sort((u,v)=>u-v),p=(x.length-1)*q,lo=Math.floor(p),hi=Math.ceil(p);return x[lo]+(x[hi]-x[lo])*(p-lo)}
+function studioProfile(){
+ const numeric=studioHeaders.filter(h=>{let vals=studioData.map(r=>r[h]).filter(v=>!studioIsMissing(v));return vals.length&&vals.filter(v=>studioNum(v)!==null).length/vals.length>=.8});
+ const missing=studioData.reduce((n,r)=>n+studioHeaders.filter(h=>studioIsMissing(r[h])).length,0);
+ const seen=new Set();let dup=0;studioData.forEach(r=>{const k=JSON.stringify(r);if(seen.has(k))dup++;else seen.add(k)});
+ studioText('studioRows',studioData.length.toLocaleString());studioText('studioCols',studioHeaders.length);studioText('studioNumeric',numeric.length);studioText('studioMissing',missing.toLocaleString());studioText('studioDuplicates',dup.toLocaleString());
+ const schema=studioHeaders.map(h=>{const vals=studioData.map(r=>r[h]).filter(v=>!studioIsMissing(v)),nums=vals.filter(v=>studioNum(v)!==null).length,type=!vals.length?'empty':nums/vals.length>=.8?'numeric':vals.every(v=>!Number.isNaN(Date.parse(v))&&String(v).length>=8)?'date / time':'categorical / text';return `<div class="online-record"><b>${studioEsc(h)}</b> <span class="studio-pill">${type}</span><br><span class="muted">${vals.length} present · ${studioData.length-vals.length} missing · ${new Set(vals.map(String)).size} unique</span></div>`}).join('');
+ studioEl('studioSchema').innerHTML=schema;
+ const findings=[];if(missing)findings.push(`${missing} missing cells (${(100*missing/(studioData.length*studioHeaders.length)).toFixed(2)}% of all cells).`);else findings.push('No missing cells detected.');
+ if(dup)findings.push(`${dup} duplicate rows detected by exact row comparison.`);else findings.push('No exact duplicate rows detected.');
+ findings.push(`${numeric.length} numeric field(s) inferred using an 80% numeric-value threshold.`);
+ if(studioMeta.synthetic)findings.push('IMPORTANT: this is synthetic demonstration data, not a real-world observation.');
+ studioEl('studioQC').innerHTML=findings.map(x=>`<div class="online-record">${studioEsc(x)}</div>`).join('');
+ studioPopulateFields();studioFingerprint();
+}
+async function studioFingerprint(){
+ try{const raw=JSON.stringify(studioData);if(crypto?.subtle){const hash=await crypto.subtle.digest('SHA-256',new TextEncoder().encode(raw));const hex=[...new Uint8Array(hash)].map(b=>b.toString(16).padStart(2,'0')).join('');studioText('studioHash',hex.slice(0,16)+'…');studioMeta.sha256=hex}else studioText('studioHash','Unavailable')}
+ catch{studioText('studioHash','Unavailable')}
+}
+function studioNumericFields(){return studioHeaders.filter(h=>{const a=studioData.map(r=>r[h]).filter(v=>!studioIsMissing(v));return a.length&&a.filter(v=>studioNum(v)!==null).length/a.length>=.8})}
+function studioPopulateFields(){
+ const filter=studioEl('studioFilterField'),stats=studioEl('studioStatsField'),chart=studioEl('studioChartField');
+ if(filter)filter.innerHTML='<option value="">Choose field</option>'+studioHeaders.map(h=>`<option>${studioEsc(h)}</option>`).join('');
+ const opts=studioNumericFields().map(h=>`<option>${studioEsc(h)}</option>`).join('');
+ if(stats)stats.innerHTML=opts||'<option value="">No numeric fields</option>';
+ if(chart)chart.innerHTML=opts||'<option value="">No numeric fields</option>';
+}
+function studioApplyFilter(){
+ const field=studioEl('studioFilterField').value,op=studioEl('studioFilterOp').value,val=studioEl('studioFilterValue').value;
+ if(!field){studioText('studioFilterCount','Choose a field');return}
+ studioFiltered=studioData.filter(r=>{const v=r[field],missing=studioIsMissing(v),n=studioNum(v),q=studioNum(val);
+  if(op==='missing')return missing;if(op==='present')return !missing;if(missing)return false;
+  if(op==='contains')return String(v).toLowerCase().includes(val.toLowerCase());
+  if(op==='equals')return String(v).toLowerCase()===val.toLowerCase();
+  if(n===null||q===null)return false;
+  return op==='gt'?n>q:op==='gte'?n>=q:op==='lt'?n<q:n<=q;
+ });studioRenderTable();studioText('studioFilterCount',studioFiltered.length.toLocaleString()+' / '+studioData.length.toLocaleString()+' visible');
+}
+function studioClearFilter(){studioFiltered=studioData.slice();studioRenderTable();studioText('studioFilterCount',studioData.length.toLocaleString()+' visible')}
+function studioRenderTable(){
+ const head=studioEl('studioTableHead'),body=studioEl('studioTableBody');if(!head||!body)return;
+ head.innerHTML='<tr>'+studioHeaders.map(h=>`<th>${studioEsc(h)}</th>`).join('')+'</tr>';
+ body.innerHTML=studioFiltered.slice(0,100).map(r=>'<tr>'+studioHeaders.map(h=>`<td>${studioEsc(typeof r[h]==='object'?JSON.stringify(r[h]):r[h])}</td>`).join('')+'</tr>').join('')||'<tr><td>No records match this filter.</td></tr>';
+ studioText('studioFilterCount',studioFiltered.length.toLocaleString()+' visible');
+}
+function studioDescribe(){
+ const f=studioEl('studioStatsField').value;if(!f)return;const a=studioFiltered.map(r=>studioNum(r[f])).filter(v=>v!==null).sort((x,y)=>x-y);if(!a.length){studioEl('studioStats').textContent='No numeric values in the filtered rows.';return}
+ const mean=a.reduce((x,y)=>x+y,0)/a.length,variance=a.reduce((x,y)=>x+(y-mean)**2,0)/a.length;
+ const result={field:f,n:a.length,minimum:a[0],maximum:a[a.length-1],mean,median:studioQuantile(a,.5),standard_deviation:Math.sqrt(variance),q1:studioQuantile(a,.25),q3:studioQuantile(a,.75),missing_in_filtered:studioFiltered.length-a.length};
+ studioResults.descriptive=result;studioEl('studioStats').innerHTML=Object.entries(result).map(([k,v])=>`<div class="online-record"><b>${studioEsc(k)}</b>: ${typeof v==='number'?v.toPrecision(7):studioEsc(v)}</div>`).join('');studioMakeReport();
+}
+function studioHistogram(){
+ const f=studioEl('studioChartField').value,canvas=studioEl('studioChart'),ctx=canvas.getContext('2d');if(!f)return;
+ const a=studioFiltered.map(r=>studioNum(r[f])).filter(v=>v!==null);ctx.clearRect(0,0,canvas.width,canvas.height);
+ if(!a.length){studioText('studioChartNote','No numeric values to plot.');return}
+ const min=Math.min(...a),max=Math.max(...a),bins= Math.min(24,Math.max(5,Math.ceil(Math.sqrt(a.length)))),counts=Array(bins).fill(0);
+ a.forEach(v=>{const i=max===min?0:Math.min(bins-1,Math.floor((v-min)/(max-min)*bins));counts[i]++});
+ const pad=42,w=canvas.width-pad*2,h=canvas.height-pad*2,peak=Math.max(...counts,1),bw=w/bins;
+ ctx.strokeStyle='#47647b';ctx.lineWidth=1;ctx.beginPath();ctx.moveTo(pad,12);ctx.lineTo(pad,pad+h);ctx.lineTo(pad+w,pad+h);ctx.stroke();
+ counts.forEach((c,i)=>{const bh=c/peak*h;ctx.fillStyle='#24bde8';ctx.fillRect(pad+i*bw+2,pad+h-bh,Math.max(1,bw-4),bh)});
+ ctx.fillStyle='#b8cfe0';ctx.font='12px Arial';ctx.fillText(String(min.toPrecision(4)),pad,pad+h+20);ctx.fillText(String(max.toPrecision(4)),pad+w-50,pad+h+20);ctx.fillText('Frequency',6,18);
+ studioText('studioChartNote',`${f}: ${a.length} numeric observations · ${bins} bins · range ${min} to ${max}.`);studioResults.histogram={field:f,n:a.length,bins,counts,min,max};studioMakeReport();
+}
+function studioPearson(a,b){
+ const n=a.length;if(n<3)return null;const ma=a.reduce((x,y)=>x+y,0)/n,mb=b.reduce((x,y)=>x+y,0)/n;let xy=0,xx=0,yy=0;
+ for(let i=0;i<n;i++){const x=a[i]-ma,y=b[i]-mb;xy+=x*y;xx+=x*x;yy+=y*y}
+ return xx&&yy?xy/Math.sqrt(xx*yy):null;
+}
+function studioCorrelations(){
+ const fs=studioNumericFields(),pairs=[];
+ for(let i=0;i<fs.length;i++)for(let j=i+1;j<fs.length;j++){
+  const a=[],b=[];studioFiltered.forEach(r=>{const x=studioNum(r[fs[i]]),y=studioNum(r[fs[j]]);if(x!==null&&y!==null){a.push(x);b.push(y)}});
+  const r=studioPearson(a,b);if(r!==null)pairs.push({x:fs[i],y:fs[j],r,n:a.length});
+ }
+ pairs.sort((a,b)=>Math.abs(b.r)-Math.abs(a.r));studioResults.correlations=pairs;
+ studioEl('studioCorr').innerHTML=pairs.slice(0,15).map(p=>`<div class="online-record"><b>${studioEsc(p.x)} ↔ ${studioEsc(p.y)}</b><br>r = ${p.r.toFixed(4)} · n = ${p.n}</div>`).join('')||'Not enough paired numeric data.';
+ studioMakeReport();
+}
+function studioOutliers(){
+ const findings=[];studioNumericFields().forEach(f=>{const a=studioFiltered.map(r=>studioNum(r[f])).filter(v=>v!==null);if(a.length<4)return;const q1=studioQuantile(a,.25),q3=studioQuantile(a,.75),iqr=q3-q1,lo=q1-1.5*iqr,hi=q3+1.5*iqr;const n=a.filter(v=>v<lo||v>hi).length;findings.push({field:f,n,total:a.length,lower:lo,upper:hi})});
+ studioResults.iqr=findings;studioEl('studioOutlier').innerHTML=findings.map(x=>`<div class="online-record"><b>${studioEsc(x.field)}</b><br>${x.n} / ${x.total} candidates · bounds ${x.lower.toPrecision(5)} to ${x.upper.toPrecision(5)}</div>`).join('')||'No suitable numeric fields.';studioMakeReport();
+}
+function studioMakeReport(){
+ if(!studioMeta)return;const report=[
+ 'STEC DATA INTELLIGENCE STUDIO — ANALYSIS REPORT',
+ 'Dataset: '+(studioEl('studioTitle').value||studioMeta.fileName||'Untitled'),
+ 'Origin: '+studioMeta.origin,'Loaded at (UTC): '+studioMeta.loadedAt,
+ 'Source URL / DOI: '+(studioEl('studioSource').value||'Not supplied'),
+ 'Units / notes: '+(studioEl('studioUnits').value||'Not supplied'),
+ 'Rows: '+studioData.length,'Columns: '+studioHeaders.join(', '),
+ 'Visible rows after filter: '+studioFiltered.length,
+ 'SHA-256: '+(studioMeta.sha256||'pending / unavailable'),
+ 'Processing: local browser-side parsing; no imputation or unit conversion.',
+ 'Descriptive statistics: '+JSON.stringify(studioResults.descriptive||null),
+ 'Correlations: '+JSON.stringify(studioResults.correlations||[]),
+ 'IQR screening: '+JSON.stringify(studioResults.iqr||[]),
+ 'Interpretation: exploratory computational outputs; verify source documentation, units, uncertainty, calibration and selection effects independently.'
+ ].join('\n');studioText('studioReport',report);
+}
+function studioCSV(rows){
+ const quote=v=>{let x=typeof v==='object'&&v!==null?JSON.stringify(v):String(v??'');return /[",\r\n]/.test(x)?'"'+x.replace(/"/g,'""')+'"':x};
+ return [studioHeaders.map(quote).join(','),...rows.map(r=>studioHeaders.map(h=>quote(r[h])).join(','))].join('\r\n');
+}
+function studioDownload(name,content,type){
+ const blob=new Blob([content],{type}),url=URL.createObjectURL(blob),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1200);
+}
+function studioExportCSV(){if(!studioMeta)return;studioDownload('STEC_filtered_dataset.csv',studioCSV(studioFiltered),'text/csv;charset=utf-8')}
+function studioExportJSON(){if(!studioMeta)return;studioMakeReport();studioDownload('STEC_analysis_bundle.json',JSON.stringify({metadata:studioMeta,title:studioEl('studioTitle').value,source:studioEl('studioSource').value,units_notes:studioEl('studioUnits').value,filter:{visible:studioFiltered.length,total:studioData.length},results:studioResults,report:studioEl('studioReport').textContent},null,2),'application/json')}
+function studioExportReport(){if(studioMeta){studioMakeReport();studioDownload('STEC_research_analysis_report.txt',studioEl('studioReport').textContent,'text/plain;charset=utf-8')}}
+function studioCopyCitation(){
+ if(!studioMeta)return;const c=(studioEl('studioTitle').value||studioMeta.fileName||'Untitled dataset')+'. '+(studioMeta.origin||'Dataset')+'. Imported into STEC Data Intelligence Studio on '+studioMeta.loadedAt+'. Source: '+(studioEl('studioSource').value||'not supplied')+'.';
+ if(navigator.clipboard?.writeText)navigator.clipboard.writeText(c).then(()=>studioText('studioIntakeStatus','Citation copied.')).catch(()=>studioText('studioIntakeStatus',c));else studioText('studioIntakeStatus',c);
+}
+function studioReset(){
+ studioData=[];studioFiltered=[];studioHeaders=[];studioMeta=null;studioResults={};
+ ['studioRows','studioCols','studioNumeric','studioMissing','studioDuplicates','studioHash'].forEach(id=>studioText(id,'—'));
+ ['studioSchema','studioQC','studioStats','studioCorr','studioOutlier','studioReport'].forEach(id=>studioText(id,'No dataset loaded.'));
+ const c=studioEl('studioChart')?.getContext('2d');if(c)c.clearRect(0,0,760,300);
+ studioEl('studioTableHead').innerHTML='';studioEl('studioTableBody').innerHTML='<tr><td>Load a dataset to preview records.</td></tr>';studioText('studioIntakeStatus','Workspace reset.');studioPopulateFields();studioText('studioFilterCount','0 visible');
+}
+(function studioInit(){
+ const d=studioEl('studioDrop');if(!d)return;
+ ['dragenter','dragover'].forEach(ev=>d.addEventListener(ev,e=>{e.preventDefault();d.classList.add('drag')}));
+ ['dragleave','drop'].forEach(ev=>d.addEventListener(ev,e=>{e.preventDefault();d.classList.remove('drag')}));
+ d.addEventListener('drop',e=>{const f=e.dataTransfer?.files?.[0];if(f){const input=studioEl('studioFile');const dt=new DataTransfer();dt.items.add(f);input.files=dt.files;studioLoadFile()}});
+})();
+
+</script>
+
+<script>
+/* STEC v8: live public API connectors, provenance, streaming CSV and reproducible manifests */
+const HUB={records:{},satellites:[],experiments:[],last:null,three:null,renderer:null,scene:null,camera:null,anim:null};
+const hub$=id=>document.getElementById(id);
+function hubStatus(id,state,msg){const e=hub$(id);if(!e)return;e.className='api-status '+(state==='OK'?'ok':state==='ERROR'?'err':state==='FETCHING'?'busy':'');e.textContent=msg||state}
+function hubLog(source,data,url){const rec={source,url,observed_at:new Date().toISOString(),http_status:200,record_count:Array.isArray(data)?data.length:(data?.features?.length??data?.items?.length??data?.feed?.length??(data?1:0)),data};HUB.records[source]=rec;HUB.last=rec.observed_at;hubUpdateSummary();hubRenderSourceCards();hub$("hubRaw").textContent=JSON.stringify(rec,null,2);return rec}
+function hubUpdateSummary(){const rs=Object.values(HUB.records);hub$('hubConnected').textContent=rs.length;hub$('hubRecords').textContent=rs.reduce((n,r)=>n+(r.record_count||0),0).toLocaleString();hub$('hubLast').textContent=HUB.last?new Date(HUB.last).toLocaleTimeString()+' UTC':'Never';hub$('hubSatCount').textContent=HUB.satellites.length.toLocaleString()}
+function hubRenderSourceCards(){const el=hub$('hubSourceCards');if(!el)return;el.innerHTML=Object.entries(HUB.records).map(([k,r])=>`<div class="fieldcard"><h3>${hubEsc(k)}</h3><p>Records: <b>${r.record_count}</b></p><p class="small">Fetched: ${hubEsc(r.observed_at)}</p><p class="small">HTTP ${r.http_status} · <a href="${hubEsc(r.url)}" target="_blank" rel="noopener">Open official response</a></p><button class="btn" onclick="hubShowRaw('${hubEsc(k)}')">Inspect raw payload</button></div>`).join('')||'<div class="fieldcard">No API responses yet.</div>'}
+function hubShowRaw(k){const r=HUB.records[k];if(r)hub$('hubRaw').textContent=JSON.stringify(r,null,2)}
+function hubEsc(v){return String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
+async function hubFetchJSON(url,options={}){const res=await fetch(url,{...options,headers:{Accept:'application/json',...(options.headers||{})},cache:'no-store'});const txt=await res.text();if(!res.ok)throw new Error('HTTP '+res.status+' '+res.statusText+' — '+txt.slice(0,350));let data;try{data=JSON.parse(txt)}catch(e){throw new Error('Response was not valid JSON: '+txt.slice(0,250))}return {data,status:res.status}}
+async function hubFetchCMR(){hubStatus('hubCmrStatus','FETCHING','CONNECTING');try{const q=hub$('hubCmrQuery').value.trim()||'satellite';const url='https://cmr.earthdata.nasa.gov/search/collections.json?keyword='+encodeURIComponent(q)+'&page_size=50&sort_key=-revision_date';const x=await hubFetchJSON(url);hubLog('NASA Earthdata CMR Collections',x.data,url);hubStatus('hubCmrStatus','OK','LIVE · '+(x.data.feed?.entry?.length||0)+' collections');}catch(e){hubStatus('hubCmrStatus','ERROR','FAILED');hub$('hubRaw').textContent='NASA CMR error: '+e.message}}
+async function hubFetchSTAC(){hubStatus('hubStacStatus','FETCHING','CONNECTING');try{const coll=hub$('hubStacCollection').value;const now=new Date(),start=new Date(now.getTime()-30*86400000);const body={collections:[coll],datetime:start.toISOString()+'/'+now.toISOString(),limit:30};const url='https://stac.dataspace.copernicus.eu/v1/search';const x=await hubFetchJSON(url,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(body)});hubLog('Copernicus STAC '+coll,x.data,url);hubStatus('hubStacStatus','OK','LIVE · '+(x.data.features?.length||0)+' items');}catch(e){hubStatus('hubStacStatus','ERROR','FAILED');hub$('hubRaw').textContent='Copernicus STAC error: '+e.message}}
+async function hubFetchSatellites(){hubStatus('hubSatStatus','FETCHING','CONNECTING');try{const group=hub$('hubSatGroup').value;const url='https://celestrak.org/NORAD/elements/gp.php?GROUP='+encodeURIComponent(group)+'&FORMAT=tle';const res=await fetch(url,{cache:'no-store'});const txt=await res.text();if(!res.ok)throw new Error('HTTP '+res.status+' '+txt.slice(0,250));const lines=txt.trim().split(/\r?\n/);const sats=[];for(let i=0;i<lines.length;){if(lines[i].startsWith('1 ')&&lines[i+1]?.startsWith('2 ')){sats.push({name:'NORAD '+lines[i].slice(2,7).trim(),tle1:lines[i],tle2:lines[i+1],norad:lines[i].slice(2,7).trim()});i+=2}else if(lines[i+1]?.startsWith('1 ')&&lines[i+2]?.startsWith('2 ')){sats.push({name:lines[i].trim(),tle1:lines[i+1],tle2:lines[i+2],norad:lines[i+1].slice(2,7).trim()});i+=3}else{i++}}if(!sats.length)throw new Error('No valid TLE pairs found in provider response');HUB.satellites=sats;const meta={provider:'CelesTrak',group,observed_at:new Date().toISOString(),format:'TLE',records:sats};hubLog('CelesTrak current orbital elements',meta,url);hub$('hubSatTable').innerHTML=sats.slice(0,80).map(s=>{const ep=s.tle1.slice(18,32);const inc=Number(s.tle2.slice(8,16));const mm=Number(s.tle2.slice(52,63));return `<tr><td>${hubEsc(s.name)}</td><td>${hubEsc(s.norad)}</td><td>${hubEsc(ep)}</td><td>${Number.isFinite(inc)?inc.toFixed(3)+'°':'—'}</td><td>${Number.isFinite(mm)?mm.toFixed(5):'—'}</td></tr>`}).join('');hubStatus('hubSatStatus','OK','LIVE · '+sats.length+' orbital element sets');hubRenderGlobe()}catch(e){hubStatus('hubSatStatus','ERROR','FAILED');hub$('hubGlobeNote').textContent='Live satellite request failed: '+e.message;hub$('hubRaw').textContent='CelesTrak error: '+e.message}}
+async function hubFetchQuakes(){hubStatus('hubQuakeStatus','FETCHING','CONNECTING');try{const mag=hub$('hubQuakeMag').value;const end=new Date(),start=new Date(end.getTime()-7*86400000);const url='https://earthquake.usgs.gov/fdsnws/event/1/query?format=geojson&starttime='+start.toISOString()+'&endtime='+end.toISOString()+'&minmagnitude='+mag+'&orderby=time';const x=await hubFetchJSON(url);hubLog('USGS Earthquake Catalog',x.data,url);hubStatus('hubQuakeStatus','OK','LIVE · '+(x.data.features?.length||0)+' events')}catch(e){hubStatus('hubQuakeStatus','ERROR','FAILED');hub$('hubRaw').textContent='USGS error: '+e.message}}
+async function hubFetchDONKI(){hubStatus('hubDonkiStatus','FETCHING','CONNECTING');try{const key=hub$('hubNasaKey').value.trim()||'DEMO_KEY';const end=new Date(),start=new Date(end.getTime()-30*86400000);const url='https://api.nasa.gov/DONKI/CME?startDate='+start.toISOString().slice(0,10)+'&endDate='+end.toISOString().slice(0,10)+'&api_key='+encodeURIComponent(key);const x=await hubFetchJSON(url);hubLog('NASA DONKI CME',x.data,url.replace(/api_key=[^&]+/,'api_key=REDACTED'));hubStatus('hubDonkiStatus','OK','LIVE · '+x.data.length+' CME events')}catch(e){hubStatus('hubDonkiStatus','ERROR','FAILED');hub$('hubRaw').textContent='NASA DONKI error: '+e.message}}
+async function hubFetchWeather(){hubStatus('hubWeatherStatus','FETCHING','CONNECTING');try{const lat=Number(hub$('hubLat').value),lon=Number(hub$('hubLon').value);if(!Number.isFinite(lat)||!Number.isFinite(lon)||Math.abs(lat)>90||Math.abs(lon)>180)throw new Error('Latitude/longitude out of range');const url='https://api.open-meteo.com/v1/forecast?latitude='+lat+'&longitude='+lon+'&current=temperature_2m,relative_humidity_2m,precipitation,wind_speed_10m,cloud_cover&hourly=temperature_2m,relative_humidity_2m,wind_speed_10m&forecast_days=2&timezone=UTC';const x=await hubFetchJSON(url);hubLog('Open-Meteo forecast',x.data,url);hubStatus('hubWeatherStatus','OK','LIVE · current model fields')}catch(e){hubStatus('hubWeatherStatus','ERROR','FAILED');hub$('hubRaw').textContent='Open-Meteo error: '+e.message}}
+async function hubFetchAll(){await Promise.allSettled([hubFetchCMR(),hubFetchSTAC(),hubFetchSatellites(),hubFetchQuakes(),hubFetchDONKI(),hubFetchWeather(),hubFetchNOAA()]);hubInterpret()}
+function hubExportAll(){const bundle={software:'STEC v8',exported_at:new Date().toISOString(),records:HUB.records,satellites:HUB.satellites,experiments:HUB.experiments};hubDownload('STEC_v8_live_science_bundle.json',JSON.stringify(bundle,null,2),'application/json')}
+function hubClear(){HUB.records={};HUB.satellites=[];HUB.last=null;hubUpdateSummary();hubRenderSourceCards();hub$('hubRaw').textContent='Cache cleared. No API data are stored.';hub$('hubSatTable').innerHTML='<tr><td colspan="5">No satellite records loaded.</td></tr>';hub$('hubGlobeNote').textContent='No live orbital elements loaded.';hubStatus('hubSatStatus','IDLE','CLEARED')}
+function hubInterpret(){const rs=Object.values(HUB.records);if(!rs.length){hub$('hubInterpretOut').textContent='No real API response is available. Fetch one or more official sources first.';return}const out=['STEC EVIDENCE-LED AUTOMATED INTERPRETATION','Generated: '+new Date().toISOString(),'','SOURCE INVENTORY'];rs.forEach(r=>out.push(`• ${r.source}: ${r.record_count} records; HTTP ${r.http_status}; observed ${r.observed_at}; URL ${r.url}`));const cmr=HUB.records['NASA Earthdata CMR Collections'];if(cmr){const entries=cmr.data?.feed?.entry||[];out.push('','NASA CMR observations: '+entries.length+' collection metadata entries returned. These are catalogue descriptions, not measured satellite pixel values.');if(entries[0])out.push('Example collection: '+(entries[0].title||'untitled')+'; provider '+(entries[0].provider_id||'not supplied')+'.')};const st=Object.values(HUB.records).find(r=>r.source.startsWith('Copernicus STAC'));if(st){const fs=st.data?.features||[];out.push('','Copernicus STAC: '+fs.length+' catalogue items. Each item describes an observation/product; inspect item assets and processing level before quantitative use.');if(fs[0])out.push('Most recent returned item id: '+fs[0].id+'; datetime '+(fs[0].properties?.datetime||'not supplied')+'.')};const q=HUB.records['USGS Earthquake Catalog'];if(q){const fs=q.data?.features||[],m=fs.map(f=>f.properties?.mag).filter(Number.isFinite);out.push('','USGS events: '+fs.length+' events in selected 7-day window.');if(m.length)out.push('Magnitude range in returned sample: '+Math.min(...m).toFixed(2)+' to '+Math.max(...m).toFixed(2)+'; arithmetic mean '+(m.reduce((a,b)=>a+b,0)/m.length).toFixed(2)+'. This is a descriptive summary, not a seismic hazard forecast.')};const w=HUB.records['Open-Meteo forecast'];if(w){const c=w.data?.current||{};out.push('','Open-Meteo current model fields: '+JSON.stringify(c));out.push('This is model output for the requested coordinate/time, not a direct station measurement.')};const d=HUB.records['NASA DONKI CME'];if(d)out.push('','NASA DONKI CME entries: '+d.record_count+' catalogued CME event records for the requested date window; catalogue entries are not by themselves a geomagnetic-impact measurement.');if(HUB.satellites.length)out.push('','CelesTrak: '+HUB.satellites.length+' current orbital element sets fetched. Orbit visualization requires propagation of TLEs and is approximate; element epoch and model uncertainty matter.');out.push('','LIMITATIONS / SCIENTIFIC CAUTION','• API success confirms retrieval, not scientific validity.','• Catalogue metadata, model forecasts, event catalogues and instrument measurements are different data types.','• Verify units, temporal coverage, processing level, calibration, selection effects and license before inference.','• No causal or discovery claim is made by this automated summary.','• No generative AI model was called in this local analysis.');hub$('hubInterpretOut').textContent=out.join('\n')}
+function hubExportInterpretation(){hubInterpret();hubDownload('STEC_evidence_interpretation.txt',hub$('hubInterpretOut').textContent+'\n\nPROVENANCE BUNDLE\n'+JSON.stringify(HUB.records,null,2),'text/plain;charset=utf-8')}
+async function hubCallAIBackend(){const endpoint=hub$('hubAiEndpoint').value.trim();if(!endpoint){hubStatus('hubAiStatus','ERROR','ENDPOINT REQUIRED');return}try{const u=new URL(endpoint);if(u.protocol!=='https:')throw new Error('Use HTTPS for the secured backend endpoint');hubStatus('hubAiStatus','FETCHING','SENDING EVIDENCE');const payload={software:'STEC v8',created_at:new Date().toISOString(),instruction:'Interpret only the supplied evidence. Distinguish observations, catalogue metadata and model output. State uncertainties, units, limitations and do not claim discoveries unsupported by the data.',sources:HUB.records,orbital_element_count:HUB.satellites.length};const res=await fetch(u.href,{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify(payload)});const txt=await res.text();if(!res.ok)throw new Error('Backend HTTP '+res.status+': '+txt.slice(0,500));hub$('hubAiOut').textContent=txt.slice(0,30000);hubStatus('hubAiStatus','OK','BACKEND RESPONSE RECEIVED')}catch(e){hubStatus('hubAiStatus','ERROR','REQUEST FAILED');hub$('hubAiOut').textContent=e.message+'\nCheck that your backend is HTTPS, allows this website through CORS, and securely manages model credentials.'}}
+async function hubProcessLargeCSV(){const f=hub$('hubBigFile').files?.[0];if(!f){hubStatus('hubBigStatus','ERROR','SELECT A CSV');return}if(!window.Worker){hubStatus('hubBigStatus','ERROR','WORKER UNSUPPORTED');return}hubStatus('hubBigStatus','FETCHING','PROCESSING');hub$('hubBigOut').textContent='Starting streaming worker…';const workerCode=`self.onmessage=async e=>{const file=e.data.file,chunk=4*1024*1024,decoder=new TextDecoder('utf-8');let offset=0,carry='',headers=null,rows=0,valid=0,missing={},stats={},first=[];function parse(line){let a=[],v='',q=false;for(let i=0;i<line.length;i++){let c=line[i];if(c==='"'){if(q&&line[i+1]==='"'){v+='"';i++}else q=!q}else if(c===','&&!q){a.push(v);v=''}else v+=c}a.push(v);return a}function consume(line){if(!line.trim())return;const a=parse(line);if(!headers){headers=a.map((x,i)=>x.trim()||('column_'+(i+1)));headers.forEach(h=>{missing[h]=0;stats[h]={n:0,mean:0,M2:0,min:null,max:null}});return}rows++;if(first.length<5)first.push(a.slice(0,headers.length));for(let i=0;i<headers.length;i++){let v=(a[i]??'').trim(),h=headers[i];if(v===''){missing[h]++;continue}let n=Number(v);if(Number.isFinite(n)){let s=stats[h];s.n++;let d=n-s.mean;s.mean+=d/s.n;s.M2+=d*(n-s.mean);s.min=s.min===null?n:Math.min(s.min,n);s.max=s.max===null?n:Math.max(s.max,n)}}valid++}try{while(offset<file.size){let buf=await file.slice(offset,Math.min(file.size,offset+chunk)).arrayBuffer();offset+=buf.byteLength;let text=carry+decoder.decode(buf,{stream:offset<file.size});let lines=text.split(/\\r?\\n/);carry=lines.pop()||'';for(const line of lines)consume(line);self.postMessage({type:'progress',offset,size:file.size,rows})}carry+=decoder.decode();if(carry)consume(carry);const out={file:file.name,bytes:file.size,rows,columns:headers?.length||0,headers,missing,statistics:Object.fromEntries(Object.entries(stats).filter(([k,v])=>v.n).map(([k,v])=>[k,{count:v.n,mean:v.mean,sd:v.n>1?Math.sqrt(v.M2/(v.n-1)):0,min:v.min,max:v.max}])),preview:first,limitations:'CSV rows containing embedded newline characters are not supported. Empty cells are counted as missing; no imputation or unit conversion performed.'};self.postMessage({type:'done',result:out})}catch(err){self.postMessage({type:'error',error:String(err)})}};`;const blob=new Blob([workerCode],{type:'text/javascript'}),url=URL.createObjectURL(blob),w=new Worker(url);w.onmessage=e=>{const m=e.data;if(m.type==='progress')hub$('hubBigOut').textContent='Read '+(m.offset/1048576).toFixed(1)+' / '+(m.size/1048576).toFixed(1)+' MiB · rows '+m.rows.toLocaleString();if(m.type==='done'){hubStatus('hubBigStatus','OK','COMPLETE');hub$('hubBigOut').textContent=JSON.stringify(m.result,null,2);HUB.records['Large CSV local stream analysis']={source:'Local CSV streaming analysis',url:'Local file: '+f.name,observed_at:new Date().toISOString(),http_status:'LOCAL',record_count:m.result.rows,data:m.result};URL.revokeObjectURL(url);w.terminate()}if(m.type==='error'){hubStatus('hubBigStatus','ERROR','FAILED');hub$('hubBigOut').textContent=m.error;URL.revokeObjectURL(url);w.terminate()}};w.onerror=e=>{hubStatus('hubBigStatus','ERROR','WORKER ERROR');hub$('hubBigOut').textContent=e.message;URL.revokeObjectURL(url);w.terminate()};w.postMessage({file:f})}
+async function hubSha256(obj){const bytes=new TextEncoder().encode(typeof obj==='string'?obj:JSON.stringify(obj));if(!crypto?.subtle)return 'SHA-256 unavailable in this browser context';const hash=await crypto.subtle.digest('SHA-256',bytes);return [...new Uint8Array(hash)].map(b=>b.toString(16).padStart(2,'0')).join('')}
+async function hubSaveExperiment(){const payload={software:'STEC v8',title:hub$('hubExpTitle').value,question:hub$('hubExpQuestion').value,method:hub$('hubExpMethod').value,random_seed:Number(hub$('hubExpSeed').value),created_at:new Date().toISOString(),sources:HUB.records,source_urls:Object.values(HUB.records).map(r=>r.url),satellite_group:hub$('hubSatGroup').value,algorithm:'STEC evidence-led summary + provider API retrieval; no generative AI invoked',reproducibility_note:'Replay requires the exported raw snapshots. Upstream sources may revise data; browser/runtime/library versions can affect processing.'};payload.manifest_sha256=await hubSha256(payload);HUB.experiments.push(payload);hub$('hubExpOut').textContent=JSON.stringify(payload,null,2);log('Reproducible experiment manifest created',{title:payload.title,sha256:payload.manifest_sha256})}
+function hubExportExperiments(){hubDownload('STEC_reproducible_experiment_archive.json',JSON.stringify({software:'STEC v8',exported_at:new Date().toISOString(),experiments:HUB.experiments,source_snapshots:HUB.records},null,2),'application/json')}
+function hubDownload(name,content,type){const b=new Blob([content],{type}),u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1500)}
+async function hubLoadScript(src){return new Promise((resolve,reject)=>{const s=document.createElement('script');s.src=src;s.onload=resolve;s.onerror=()=>reject(new Error('Could not load '+src));document.head.appendChild(s)})}
+async function hubRenderGlobe(){if(!HUB.satellites.length){hubStatus('hub3dStatus','IDLE','FETCH ORBIT DATA FIRST');return}try{if(!window.THREE)await hubLoadScript('https://cdnjs.cloudflare.com/ajax/libs/three.js/r128/three.min.js');if(!window.satellite)await hubLoadScript('https://cdn.jsdelivr.net/npm/satellite.js@5.0.0/dist/satellite.min.js');const THREE=window.THREE;const canvas=hub$('stecGlobe');if(HUB.renderer){HUB.renderer.dispose();HUB.renderer=null}const renderer=new THREE.WebGLRenderer({canvas,antialias:true,alpha:false});renderer.setPixelRatio(Math.min(devicePixelRatio||1,2));renderer.setSize(canvas.clientWidth||900,470,false);const scene=new THREE.Scene();scene.background=new THREE.Color(0x020812);const camera=new THREE.PerspectiveCamera(45,(canvas.clientWidth||900)/470,.1,1000);camera.position.set(0,2.5,5.5);const earth=new THREE.Mesh(new THREE.SphereGeometry(1,48,32),new THREE.MeshPhongMaterial({color:0x1c5d8a,emissive:0x061b2c,shininess:22,wireframe:false}));scene.add(earth);const grid=new THREE.Mesh(new THREE.SphereGeometry(1.008,24,16),new THREE.MeshBasicMaterial({color:0x56c9f4,wireframe:true,transparent:true,opacity:.14}));scene.add(grid);scene.add(new THREE.AmbientLight(0x8caecc,1.1));const light=new THREE.DirectionalLight(0xffffff,1.5);light.position.set(4,3,5);scene.add(light);const points=[];const colors=[0x42d9ff,0xffc857,0x83f0a5,0xff7d96];HUB.satellites.slice(0,80).forEach((s,i)=>{try{const rec=satellite.twoline2satrec(s.tle1,s.tle2);const pv=satellite.propagate(rec,new Date());if(!pv.position)return;const p=pv.position;const mag=Math.sqrt(p.x*p.x+p.y*p.y+p.z*p.z);if(!mag)return;const v=new THREE.Vector3(p.x/mag*1.12,p.z/mag*1.12,-p.y/mag*1.12);const dot=new THREE.Mesh(new THREE.SphereGeometry(.018,8,8),new THREE.MeshBasicMaterial({color:colors[i%colors.length]}));dot.position.copy(v);scene.add(dot);points.push({dot,rec,name:s.name})}catch(e){}});HUB.renderer=renderer;HUB.scene=scene;HUB.camera=camera;let dragging=false,lastX=0,lastY=0;canvas.onpointerdown=e=>{dragging=true;lastX=e.clientX;lastY=e.clientY;canvas.setPointerCapture(e.pointerId)};canvas.onpointerup=()=>dragging=false;canvas.onpointermove=e=>{if(!dragging)return;earth.rotation.y+=(e.clientX-lastX)*.008;earth.rotation.x+=(e.clientY-lastY)*.008;grid.rotation.copy(earth.rotation);lastX=e.clientX;lastY=e.clientY};if(HUB.anim)cancelAnimationFrame(HUB.anim);const animate=()=>{HUB.anim=requestAnimationFrame(animate);if(!dragging){earth.rotation.y+=.0007;grid.rotation.y=earth.rotation.y}renderer.render(scene,camera)};animate();hubStatus('hub3dStatus','OK','3D · '+points.length+' PROPAGATED POSITIONS');hub$('hubGlobeNote').textContent='3D globe with '+points.length+' plotted satellites from CelesTrak TLEs. Positions propagated at '+new Date().toISOString()+'. Simplified geocentric visualization; not a precision tracking display.'}catch(e){hubStatus('hub3dStatus','ERROR','3D LIBRARY / WEBGL UNAVAILABLE');hub$('hubGlobeNote').textContent='3D view could not initialize: '+e.message+'. Live TLE data remain available in the table and export.'}}
+
+/* STEC v9: live aircraft observations with explicit provenance and no synthetic records */
+const STEC_FLIGHT={data:null,query:null,fetchedAt:null,url:null};
+const sf$=id=>document.getElementById(id);
+const sfEsc=v=>String(v===null||v===undefined?'—':v).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+function sfNum(v,d=1){const n=Number(v);return Number.isFinite(n)?n.toFixed(d):'—'}
+async function stecFlightFetch(){
+ const lat=Number(sf$('stecFlightLat').value),lon=Number(sf$('stecFlightLon').value),radius=Number(sf$('stecFlightRadius').value);
+ if(!sf$('stecFlightLat').value||!sf$('stecFlightLon').value||!Number.isFinite(lat)||!Number.isFinite(lon)||Math.abs(lat)>90||Math.abs(lon)>180){sf$('stecFlightStatus').textContent='Enter valid latitude and longitude before querying. No default location is assumed.';return}
+ const url=`https://api.adsb.lol/v2/lat/${encodeURIComponent(lat)}/lon/${encodeURIComponent(lon)}/dist/${encodeURIComponent(radius)}`;
+ sf$('stecFlightState').textContent='REQUESTING';sf$('stecFlightStatus').textContent='Requesting current receiver-network reports…';
+ try{
+  const res=await fetch(url,{cache:'no-store',headers:{Accept:'application/json'}});const raw=await res.text();if(!res.ok)throw new Error(`HTTP ${res.status} ${res.statusText}: ${raw.slice(0,240)}`);
+  let data;try{data=JSON.parse(raw)}catch(e){throw new Error('Provider response was not valid JSON')}
+  if(!data||!Array.isArray(data.ac))throw new Error('Unexpected provider schema: aircraft array “ac” is missing');
+  STEC_FLIGHT={data,query:{lat,lon,radius_nm:radius},fetchedAt:new Date().toISOString(),url};
+  const ac=data.ac,now=Number(data.now),ages=ac.map(a=>Number(a.seen_pos)).filter(Number.isFinite),valid=ac.filter(a=>Number.isFinite(Number(a.lat))&&Number.isFinite(Number(a.lon))),hex=ac.map(a=>a.hex).filter(Boolean),dups=hex.length-new Set(hex).size;
+  sf$('stecFlightState').textContent='LIVE RESPONSE';sf$('stecFlightCount').textContent=ac.length.toLocaleString();sf$('stecFlightApiTime').textContent=Number.isFinite(now)?new Date(now*1000).toISOString():'Not supplied';sf$('stecFlightFetchTime').textContent=STEC_FLIGHT.fetchedAt;sf$('stecFlightAge').textContent=ages.length?`${Math.min(...ages).toFixed(1)}–${Math.max(...ages).toFixed(1)} s`:'Not supplied';
+  sf$('stecFlightStatus').textContent=`HTTP ${res.status} · ${ac.length} aircraft reports · search radius ${radius} NM · source reports are not guaranteed complete.`;
+  sf$('stecFlightRows').innerHTML=ac.slice(0,300).map(a=>`<tr><td><b>${sfEsc((a.flight||'').trim()||'No callsign')}</b><br><span class="small muted">${sfEsc(a.hex||'No ICAO hex')}</span></td><td>${sfEsc(sfNum(a.lat,5))}, ${sfEsc(sfNum(a.lon,5))}</td><td>${sfEsc(a.alt_baro==='ground'?'ground':(a.alt_baro==null?'—':sfNum(a.alt_baro,0)+' ft'))}</td><td>${sfEsc(a.gs==null?'—':sfNum(a.gs,1)+' kt')}</td><td>${sfEsc(a.track==null?'—':sfNum(a.track,1)+'°')}</td><td>${sfEsc(a.baro_rate==null?'—':sfNum(a.baro_rate,0)+' ft/min')}</td><td>${sfEsc(a.seen_pos==null?'—':sfNum(a.seen_pos,1)+' s')}</td><td>${sfEsc(a.type||a.category||'Not supplied')}</td></tr>`).join('')||'<tr><td colspan="8">Provider returned zero aircraft in this query area at this time.</td></tr>';
+  const missing={coordinates:ac.length-valid.length,callsign:ac.filter(a=>!String(a.flight||'').trim()).length,altitude:ac.filter(a=>a.alt_baro==null).length,speed:ac.filter(a=>a.gs==null).length,track:ac.filter(a=>a.track==null).length,positionAge:ac.filter(a=>a.seen_pos==null).length};
+  const sourceCounts={};ac.forEach(a=>{const k=a.type||'not supplied';sourceCounts[k]=(sourceCounts[k]||0)+1});
+  sf$('stecFlightQA').textContent=[`Query centre: ${lat}, ${lon} (WGS-84 decimal degrees)`,`Radius: ${radius} nautical miles`,`API time: ${sf$('stecFlightApiTime').textContent}`,`Retrieved at: ${STEC_FLIGHT.fetchedAt}`,`Returned aircraft: ${ac.length}`,`Records with valid coordinates: ${valid.length}`,`Duplicate ICAO hex values in response: ${dups}`,`Missing fields: ${JSON.stringify(missing,null,2)}`,`Aircraft type/category distribution: ${JSON.stringify(sourceCounts,null,2)}`,`Interpretation: ${valid.length} records include coordinates. A missing field is not zero and has not been imputed. Position age is network age, not an instrument accuracy estimate.`].join('\n');
+  sf$('stecFlightRaw').textContent=JSON.stringify({provider:'adsb.lol',endpoint:url,query:STEC_FLIGHT.query,retrieved_at:STEC_FLIGHT.fetchedAt,api_time:sf$('stecFlightApiTime').textContent,license:'ODbL 1.0 — check current provider terms',response:data},null,2);
+ }catch(e){STEC_FLIGHT={data:null,query:{lat,lon,radius_nm:radius},fetchedAt:new Date().toISOString(),url};sf$('stecFlightState').textContent='UNAVAILABLE';sf$('stecFlightStatus').textContent='No real data received: '+e.message;sf$('stecFlightCount').textContent='—';sf$('stecFlightApiTime').textContent='—';sf$('stecFlightFetchTime').textContent=STEC_FLIGHT.fetchedAt;sf$('stecFlightAge').textContent='—';sf$('stecFlightRows').innerHTML='<tr><td colspan="8">No verified response. STEC does not generate replacement aircraft records.</td></tr>';sf$('stecFlightQA').textContent='Request failed. '+e.message+'\nNo synthetic data have been inserted.';sf$('stecFlightRaw').textContent='No valid provider payload retained.'}
+}
+function stecFlightExport(kind){if(!STEC_FLIGHT.data){sf$('stecFlightStatus').textContent='No verified response to export.';return}const ac=STEC_FLIGHT.data.ac||[];let body,name,mime;if(kind==='csv'){const cols=['hex','flight','lat','lon','alt_baro','alt_geom','gs','track','baro_rate','seen_pos','seen','type','category','squawk','emergency'];const q=v=>'"'+String(v??'').replace(/"/g,'""')+'"';body=[cols.join(','),...ac.map(a=>cols.map(k=>q(a[k])).join(','))].join('\n');name='STEC_ADSB_aircraft_records.csv';mime='text/csv;charset=utf-8'}else{body=JSON.stringify({provider:'adsb.lol',query:STEC_FLIGHT.query,endpoint:STEC_FLIGHT.url,retrieved_at:STEC_FLIGHT.fetchedAt,api_time:STEC_FLIGHT.data.now||null,license:'ODbL 1.0 — verify provider terms',response:STEC_FLIGHT.data},null,2);name='STEC_ADSB_raw_observation.json';mime='application/json'}const blob=new Blob([body],{type:mime}),a=document.createElement('a'),u=URL.createObjectURL(blob);a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1500)}
+
+
+/* Unified research archive: one user-facing archive view over typed source stores. */
+const STEC_ARCHIVE_KEYS=[
+ ['Computer activity','STEC_ACTIVITY'],['Research records','STEC_RESEARCH'],['Online observations','STEC_ONLINE_REAL_DATA'],
+ ['Scientific evidence','STEC_EVIDENCE_RECORDS'],['Advanced source snapshots','STEC_ADVANCED_INTELLIGENCE_V1'],['Neutrino-X records','STEC_NEUTRINO_X_V1'],
+ ['Online mission records','STEC_ONLINE_MISSION_DATA'],['Satellite image observation metadata','STEC_SATELLITE_IMAGE_RECORDS']
+];
+function stecArchiveRead(){const groups=[];for(const [label,key] of STEC_ARCHIVE_KEYS){try{const raw=localStorage.getItem(key);if(raw===null)continue;const value=JSON.parse(raw);let count=Array.isArray(value)?value.length:(value&&typeof value==='object'?Object.values(value).reduce((n,v)=>n+(Array.isArray(v)?v.length:0),0):0);groups.push({label,key,count,value});}catch(e){groups.push({label,key,count:0,error:'Stored value could not be parsed'});}}return {schema:'STEC-Research-Archive-1.0',generatedAt:new Date().toISOString(),groups};}
+function renderUnifiedArchive(){const a=stecArchiveRead(),total=a.groups.reduce((n,g)=>n+g.count,0),out=document.getElementById('uaSummary');if(!out)return;document.getElementById('uaGroups').textContent=a.groups.length;document.getElementById('uaTotal').textContent=total;document.getElementById('uaUpdated').textContent=new Date(a.generatedAt).toLocaleString();out.textContent=a.groups.length?a.groups.map(g=>`${g.label}\nStorage key: ${g.key}\nRecords/items: ${g.count}${g.error?'\nStatus: '+g.error:''}`).join('\n\n'):'No stored research records found. No demo data are inserted.';}
+function exportUnifiedArchive(){const a=stecArchiveRead(),blob=new Blob([JSON.stringify(a,null,2)],{type:'application/json'}),url=URL.createObjectURL(blob),link=document.createElement('a');link.href=url;link.download='Space_Time_Engineering_Computer_Research_Archive.json';document.body.appendChild(link);link.click();link.remove();URL.revokeObjectURL(url);}
+</script>
+
+
+<script>
+/* STEC Multi-Satellite Image Observatory — verified NASA GIBS WMS requests + local provenance archive. */
+(function(){
+ 'use strict';
+ const $=id=>document.getElementById(id);
+ const layerInfo={
+  MODIS_Terra_CorrectedReflectance_TrueColor:['NASA Terra','MODIS','Corrected Reflectance True Color (bands 1-4-3)'],
+  MODIS_Aqua_CorrectedReflectance_TrueColor:['NASA Aqua','MODIS','Corrected Reflectance True Color (bands 1-4-3)'],
+  VIIRS_SNPP_CorrectedReflectance_TrueColor:['Suomi-NPP','VIIRS','Corrected Reflectance True Color'],
+  VIIRS_NOAA20_CorrectedReflectance_TrueColor:['NOAA-20','VIIRS','Corrected Reflectance True Color'],
+  VIIRS_NOAA21_CorrectedReflectance_TrueColor:['NOAA-21','VIIRS','Corrected Reflectance True Color'],
+  'VIIRS_NOAA20_CorrectedReflectance_BandsM11-I2-I1':['NOAA-20','VIIRS','False Color composite · bands M11-I2-I1'],
+  MODIS_Terra_CorrectedReflectance_Bands721:['NASA Terra','MODIS','False Color composite · bands 7-2-1'],
+  MODIS_Aqua_CorrectedReflectance_Bands721:['NASA Aqua','MODIS','False Color composite · bands 7-2-1']
+ };
+ const STORE='STEC_SATELLITE_IMAGE_RECORDS';
+ let current=null, objectURL=null, requestController=null, requestSequence=0;
+ const utcToday=()=>new Date().toISOString().slice(0,10);
+ function set(id,v){const e=$(id);if(e)e.textContent=v}
+ function status(v){set('multiSatState',v)}
+ function setDate(){const d=$('multiSatDate');if(d){d.max=utcToday();if(!d.value)d.value=utcToday()}}
+ function readHistory(){try{const x=JSON.parse(localStorage.getItem(STORE)||'[]');return Array.isArray(x)?x:[]}catch{return []}}
+ function writeHistory(record){try{const rows=readHistory();rows.unshift(record);localStorage.setItem(STORE,JSON.stringify(rows.slice(0,200)));return true}catch(e){set('multiSatMessage','Image verified, but local metadata storage failed: '+e.message+' Export the JSON record now.');return false}}
+ window.stecMultiSatRenderHistory=function(){const rows=readHistory();const el=$('multiSatHistory');if(!el)return;el.textContent=rows.length?rows.slice(0,30).map((r,i)=>`${i+1}. ${r.satellite} · ${r.instrument}\n   Product: ${r.product}\n   Observation date: ${r.date} UTC · Retrieved: ${r.retrievedAt}\n   Provider: ${r.provider} · ${r.bytes} bytes\n   URL: ${r.requestURL}`).join('\n\n'):'No successful satellite image records saved in this browser yet.'};
+ window.stecMultiSatLatest=async function(){
+  const layer=$('multiSatLayer').value;set('multiSatMessage','Checking the selected layer time extent in NASA GIBS GetCapabilities…');
+  try{
+   const u='https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetCapabilities&VERSION=1.3.0';
+   const r=await fetch(u,{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);
+   const doc=new DOMParser().parseFromString(await r.text(),'application/xml');if(doc.querySelector('parsererror'))throw new Error('Provider returned invalid capabilities XML');
+   const node=Array.from(doc.getElementsByTagNameNS('*','Layer')).find(n=>n.getElementsByTagNameNS('*','Name')[0]?.textContent?.trim()===layer);
+   if(!node)throw new Error('Selected layer was not found in the current provider catalogue. Load the catalogue and select a listed layer.');
+   const timeNode=Array.from(node.children).find(n=>['Dimension','Extent'].includes(n.localName)&&String(n.getAttribute('name')||'').toLowerCase()==='time');
+   if(!timeNode||!timeNode.textContent.trim())throw new Error('This layer does not publish a time dimension. It may be static or its date availability is not declared; no latest date can be verified.');
+   const today=utcToday(),tokens=timeNode.textContent.trim().split(',').map(x=>x.trim()),candidates=[];
+   for(const token of tokens){const parts=token.split('/');let candidate=parts.length>1?parts[1]:parts[0];if(candidate==='..')continue;const d=(candidate.match(/^\d{4}-\d{2}-\d{2}/)||[])[0];if(d&&d<=today)candidates.push(d)}
+   if(!candidates.length)throw new Error('No published date at or before today was found in this layer time extent.');
+   const latest=candidates.sort().at(-1);$('multiSatDate').value=latest;set('multiSatMessage','Latest date declared in the provider time extent: '+latest+' UTC. Fetching this date now; actual image availability will be confirmed only after the image request succeeds.');await window.stecMultiSatFetch();
+  }catch(e){set('multiSatMessage','Could not verify a latest published date: '+e.message+' Choose a date manually and fetch it; unavailable dates will not be replaced.');status('DATE NOT VERIFIED')}
+ };
+ window.stecMultiSatFetch=async function(){
+  const layer=$('multiSatLayer').value,date=$('multiSatDate').value,bbox=$('multiSatArea').value,width=Number($('multiSatWidth').value);
+  if(!date){set('multiSatMessage','Select an observation date first.');return}
+  if(date>utcToday()){set('multiSatMessage','Future dates cannot be requested as past observations.');return}
+  const selectedOption=$('multiSatLayer').selectedOptions[0];
+  const [sat,instrument,product]=layerInfo[layer]||[selectedOption?.dataset.satellite||'NASA GIBS catalogue layer',selectedOption?.dataset.instrument||'See provider layer metadata',selectedOption?.dataset.product||selectedOption?.textContent||'Provider layer'];
+  const [west,south,east,north]=bbox.split(',').map(Number);
+  if(![west,south,east,north].every(Number.isFinite)||west>=east||south>=north||west< -180||east>180||south< -90||north>90){set('multiSatMessage','Invalid geographic bounding box. No request was sent.');return}
+  const height=Math.max(1,Math.round(width*(north-south)/(east-west)));
+  const params=new URLSearchParams({SERVICE:'WMS',REQUEST:'GetMap',VERSION:'1.3.0',LAYERS:layer,STYLES:'',FORMAT:'image/png',TRANSPARENT:'false',CRS:'EPSG:4326',BBOX:[south,west,north,east].join(','),WIDTH:String(width),HEIGHT:String(height),TIME:date});
+  const url='https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?'+params.toString();
+  if(requestController)requestController.abort();
+  requestController=new AbortController();const controller=requestController,seq=++requestSequence;
+  const timer=setTimeout(()=>controller.abort(),30000);
+  status('FETCHING NASA GIBS…');set('multiSatMessage','Requesting provider imagery. Waiting for the actual image response and browser decode check…');set('multiSatHTTP','REQUEST IN PROGRESS');set('multiSatRetrieved','—');
+  const btns=document.querySelectorAll('#stecMultiSatImageLab button');btns.forEach(b=>b.disabled=true);
+  try{
+   const response=await fetch(url,{cache:'no-store',signal:controller.signal});
+   const type=(response.headers.get('content-type')||'').toLowerCase();
+   if(!response.ok)throw new Error('NASA GIBS HTTP '+response.status+' '+response.statusText);
+   if(!type.startsWith('image/')){const msg=(await response.text()).slice(0,700);throw new Error('Provider did not return an image ('+(type||'unknown content type')+'): '+msg)}
+   const blob=await response.blob();if(!blob.size)throw new Error('Provider returned an empty image.');
+   const candidateURL=URL.createObjectURL(blob);
+   const testImage=new Image();testImage.src=candidateURL;
+   try{if(testImage.decode)await testImage.decode();else await new Promise((resolve,reject)=>{testImage.onload=resolve;testImage.onerror=()=>reject(new Error('Browser could not decode the provider image.'))})}
+   catch(e){URL.revokeObjectURL(candidateURL);throw new Error('Provider response was not a decodable image: '+e.message)}
+   if(seq!==requestSequence){URL.revokeObjectURL(candidateURL);return}
+   if(objectURL)URL.revokeObjectURL(objectURL);objectURL=candidateURL;
+   const im=$('multiSatImage'),empty=$('multiSatEmpty');im.onload=()=>{im.style.display='block';empty.style.display='none'};im.onerror=()=>{im.style.display='none';empty.style.display='block';empty.textContent='The verified image could not be displayed. Please retry.'};im.src=objectURL;im.style.display='block';empty.style.display='none';
+   const hubImage=$('hubGibsImage');if(hubImage){hubImage.onload=()=>{const n=$('hubGibsNote');if(n)n.textContent='Verified NASA GIBS image displayed. Layer: '+layer+' · Product date: '+date+' UTC.'};hubImage.onerror=()=>{const n=$('hubGibsNote');if(n)n.textContent='The duplicate preview could not load. The primary verified image viewer remains the source of truth.'};hubImage.src=url}
+   current={schema:'STEC-Satellite-Observation-1.1',providerLayerTitle:selectedOption?.dataset.layerTitle||selectedOption?.textContent||layer,providerLayerAbstract:selectedOption?.dataset.abstract||'',provider:'NASA Global Imagery Browse Services (GIBS)',endpoint:'https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi',satellite:sat,instrument,layer,product,date,requestedObservationDateUTC:date,bbox:{west,south,east,north},crs:'EPSG:4326',wmsVersion:'1.3.0',width,height,format:type,bytes:blob.size,imageDecoded:true,retrievedAt:new Date().toISOString(),requestURL:url,classification:'Provider-rendered satellite observation visualization; not raw instrument telemetry',validation:'HTTP success, image MIME type, non-empty payload, and browser image decode succeeded.'};
+   writeHistory(current);
+   set('multiSatName',sat+' · '+instrument);set('multiSatProduct',product);set('multiSatObsDate',date+' UTC');set('multiSatBBox',bbox+' (west,south,east,north)');set('multiSatRetrieved',current.retrievedAt);set('multiSatHTTP','HTTP '+response.status+' · '+type+' · '+blob.size.toLocaleString()+' bytes · DECODED');set('multiSatURL',url);set('multiSatMessage','VERIFIED PROVIDER IMAGE RECEIVED AND DECODED. Observation metadata saved locally when browser storage permits.');status('IMAGE VERIFIED · NASA GIBS');window.stecMultiSatRenderHistory();
+  }catch(err){
+   if(seq!==requestSequence)return;
+   current=null;const im=$('multiSatImage');im.removeAttribute('src');im.style.display='none';const hubImage=$('hubGibsImage');if(hubImage){hubImage.removeAttribute('src');const note=$('hubGibsNote');if(note)note.textContent='No NASA GIBS image loaded. Fetch a verified image in the Multi-Satellite Image Observatory.'}$('multiSatEmpty').style.display='block';$('multiSatEmpty').textContent='No verified image received. No synthetic image was substituted.';
+   const message=err.name==='AbortError'?'Request timed out or was cancelled after 30 seconds.':err.message;
+   set('multiSatHTTP','FAILED · '+message);set('multiSatRetrieved',new Date().toISOString());set('multiSatMessage','IMAGE NOT VERIFIED: '+message+' Check date, layer availability, internet connection, or provider service.');status('SOURCE UNAVAILABLE · NO IMAGE');
+  }finally{clearTimeout(timer);if(seq===requestSequence){requestController=null;btns.forEach(b=>b.disabled=false)}}
+ };
+ window.stecMultiSatOpen=function(){if(current?.requestURL)window.open(current.requestURL,'_blank','noopener');else set('multiSatMessage','Fetch and verify an image first.')};
+ window.stecMultiSatExport=function(){if(!current){set('multiSatMessage','No successful provider response to export.');return}const blob=new Blob([JSON.stringify(current,null,2)],{type:'application/json'}),a=document.createElement('a'),u=URL.createObjectURL(blob);a.href=u;a.download='STEC_satellite_observation_'+current.satellite.replace(/[^a-z0-9]+/gi,'_')+'_'+current.date+'.json';a.click();setTimeout(()=>URL.revokeObjectURL(u),1500)};
+ window.stecMultiSatClear=function(){if(requestController)requestController.abort();requestSequence++;current=null;if(objectURL){URL.revokeObjectURL(objectURL);objectURL=null}const im=$('multiSatImage');im.removeAttribute('src');im.style.display='none';const hubImage=$('hubGibsImage');if(hubImage){hubImage.removeAttribute('src');const note=$('hubGibsNote');if(note)note.textContent='No NASA GIBS image loaded. Fetch a verified image in the Multi-Satellite Image Observatory.'}$('multiSatEmpty').style.display='block';$('multiSatEmpty').textContent='No image fetched. The viewer will show only a successfully returned and decoded provider image.';['multiSatName','multiSatProduct','multiSatObsDate','multiSatBBox','multiSatRetrieved','multiSatURL'].forEach(id=>set(id,'—'));set('multiSatHTTP','Cleared');set('multiSatMessage','Viewer cleared. Previously saved metadata records remain in local storage.');status('READY · NOT FETCHED');window.stecMultiSatRenderHistory()};
+ let gibsLayers=[];
+ window.stecLoadGIBSCatalogue=async function(){
+  set('gibsCatalogStatus','FETCHING OFFICIAL CATALOGUE…');set('gibsCatalogCount','Requesting NASA GIBS WMS GetCapabilities…');
+  try{
+   const u='https://gibs.earthdata.nasa.gov/wms/epsg4326/best/wms.cgi?SERVICE=WMS&REQUEST=GetCapabilities&VERSION=1.3.0';
+   const r=await fetch(u,{cache:'no-store'});if(!r.ok)throw new Error('HTTP '+r.status);
+   const xmlText=await r.text();const doc=new DOMParser().parseFromString(xmlText,'application/xml');
+   if(doc.querySelector('parsererror'))throw new Error('Invalid XML returned by provider');
+   gibsLayers=Array.from(doc.getElementsByTagNameNS('*','Layer')).map(n=>{
+    const name=n.getElementsByTagNameNS('*','Name')[0]?.textContent?.trim();
+    if(!name)return null;
+    return {name,title:n.getElementsByTagNameNS('*','Title')[0]?.textContent?.trim()||name,abstract:n.getElementsByTagNameNS('*','Abstract')[0]?.textContent?.trim()||''};
+   }).filter(Boolean);
+   if(!gibsLayers.length)throw new Error('No named imagery layers found in provider response');
+   window.stecFilterGIBSCatalogue();
+   set('gibsCatalogStatus','LIVE · '+gibsLayers.length+' LAYERS');set('gibsCatalogCount','Loaded '+gibsLayers.length+' named layers directly from NASA GIBS GetCapabilities. Search results are provider metadata.');
+  }catch(e){set('gibsCatalogStatus','CATALOGUE UNAVAILABLE');set('gibsCatalogCount','Could not load official catalogue: '+e.message)}
+ };
+ window.stecFilterGIBSCatalogue=function(){
+  const q=($('gibsCatalogSearch')?.value||'').toLowerCase().trim(),sel=$('gibsCatalogSelect');if(!sel)return;
+  const hits=gibsLayers.filter(x=>(x.name+' '+x.title+' '+x.abstract).toLowerCase().includes(q)).slice(0,300);
+  sel.replaceChildren();
+  hits.forEach(x=>{const o=document.createElement('option');o.value=x.name;o.textContent=x.title+' ['+x.name+']';o.dataset.abstract=x.abstract;o.dataset.layerTitle=x.title;sel.appendChild(o)});
+  set('gibsCatalogCount',gibsLayers.length?hits.length+' matching layers shown (maximum 300 per search).':'No catalogue loaded.');
+  if(!hits.length&&gibsLayers.length){const o=document.createElement('option');o.textContent='No matching provider layers';sel.appendChild(o)}
+  window.stecChooseGIBSLayer();
+ };
+ window.stecChooseGIBSLayer=function(){
+  const s=$('gibsCatalogSelect'),o=s?.selectedOptions[0];if(!o||!o.value)return;
+  const x=gibsLayers.find(v=>v.name===o.value);if(x)set('gibsCatalogDetails','Provider layer: '+x.name+'\nTitle: '+x.title+'\nAbstract: '+(x.abstract||'No abstract supplied by provider.'));
+ };
+ window.stecUseGIBSCatalogueLayer=function(){
+  const s=$('gibsCatalogSelect'),o=s?.selectedOptions[0];if(!o||!o.value||!gibsLayers.some(x=>x.name===o.value)){set('gibsCatalogDetails','Select a valid provider layer first.');return}
+  const layer=o.value,x=gibsLayers.find(v=>v.name===layer),select=$('multiSatLayer');
+  let opt=Array.from(select.options).find(v=>v.value===layer);
+  if(!opt){opt=document.createElement('option');opt.value=layer;opt.textContent=x.title+' · '+layer;opt.dataset.satellite='NASA GIBS catalogue';opt.dataset.instrument='Provider-defined layer';opt.dataset.product=x.title;select.add(opt)}
+  select.value=layer;set('multiSatMessage','Selected official provider layer: '+x.title+'. Choose a valid product date, then press Fetch selected satellite image.');
+  $('multiSatLayer').scrollIntoView({behavior:'smooth',block:'center'});
+ };
+
+ setDate();window.stecMultiSatRenderHistory();
+})();
+</script>
+
+<script>
+/* STEC mission identity audit + session-only scheduler. Uses existing HUB data and fetch workflow. */
+(function(){
+ let routineTimer=null, routineRuns=0;
+ const el=id=>document.getElementById(id);
+ window.hubBuildMissionAudit=function(){
+  const pick=el('hubMissionPick'),out=el('hubMissionAudit');
+  if(typeof HUB==='undefined'||!Array.isArray(HUB.satellites)||!HUB.satellites.length){out.textContent='No live CelesTrak records are loaded. Fetch current orbit data first.';return}
+  const sat=HUB.satellites.find(x=>x.norad===pick.value);
+  if(!sat){out.textContent='Choose a valid satellite record from the fetched provider response.';return}
+  const l1=sat.tle1||'',l2=sat.tle2||'';
+  const epoch=l1.length>=32?l1.slice(18,32).trim():'Not supplied';
+  const inc=Number(l2.slice(8,16)),raan=Number(l2.slice(17,25)),ecc=l2.length>=33?Number('0.'+l2.slice(26,33)):NaN;
+  const arg=Number(l2.slice(34,42)),ma=Number(l2.slice(43,51)),mm=Number(l2.slice(52,63));
+  const lines=[
+   'STEC MISSION IDENTITY AUDIT','Generated (UTC): '+new Date().toISOString(),
+   'Source: CelesTrak public GP/TLE response','Object name: '+(sat.name||'Not supplied'),
+   'NORAD catalog number: '+(sat.norad||'Not supplied'),'Element epoch (raw TLE field): '+epoch,
+   'Inclination: '+(Number.isFinite(inc)?inc.toFixed(4)+' deg':'Not parseable'),
+   'RAAN: '+(Number.isFinite(raan)?raan.toFixed(4)+' deg':'Not parseable'),
+   'Eccentricity: '+(Number.isFinite(ecc)?ecc.toFixed(7):'Not parseable'),
+   'Argument of perigee: '+(Number.isFinite(arg)?arg.toFixed(4)+' deg':'Not parseable'),
+   'Mean anomaly: '+(Number.isFinite(ma)?ma.toFixed(4)+' deg':'Not parseable'),
+   'Mean motion: '+(Number.isFinite(mm)?mm.toFixed(8)+' rev/day':'Not parseable'),
+   'Operator: NOT PROVIDED by this GP/TLE record','Country: NOT PROVIDED by this GP/TLE record',
+   'Sensor / payload: NOT PROVIDED by this GP/TLE record',
+   'Current latitude / longitude / altitude: not derived by this audit; use the existing SGP4 visualization/propagation module.',
+   'Evidence boundary: TLE orbital elements are not a direct GPS observation and do not identify payload ownership or sensor.',
+   'Raw TLE line 1: '+l1,'Raw TLE line 2: '+l2
+  ];
+  out.textContent=lines.join('\n');
+ };
+ function syncMissionPicker(){
+  const pick=el('hubMissionPick'); if(!pick||typeof HUB==='undefined'||!Array.isArray(HUB.satellites))return;
+  const prior=pick.value;pick.replaceChildren();
+  if(!HUB.satellites.length){const o=document.createElement('option');o.value='';o.textContent='No CelesTrak records loaded';pick.appendChild(o);return}
+  HUB.satellites.forEach(s=>{const o=document.createElement('option');o.value=s.norad;o.textContent=(s.name||'Unnamed object')+' · NORAD '+s.norad;pick.appendChild(o)});
+  if(HUB.satellites.some(s=>s.norad===prior))pick.value=prior;
+ }
+ const oldFetchSatellites=window.hubFetchSatellites;
+ if(typeof oldFetchSatellites==='function')window.hubFetchSatellites=async function(){await oldFetchSatellites.apply(this,arguments);syncMissionPicker()};
+ document.addEventListener('DOMContentLoaded',syncMissionPicker);
+ window.hubStartRoutine=function(){
+  if(routineTimer){el('hubRoutineLog').textContent='Scheduled routine is already running.';return}
+  const mins=Math.max(15,Math.min(60,Number(el('hubRoutineInterval').value)||30));
+  const run=async()=>{routineRuns++;const started=new Date().toISOString();el('hubRoutineStatus').textContent='RUN '+routineRuns+' · RUNNING';el('hubRoutineLog').textContent='Run '+routineRuns+' started (UTC): '+started+'\nCalling the existing public-feed workflow…';try{await hubFetchAll();el('hubRoutineLog').textContent+='\nCompleted (UTC): '+new Date().toISOString()+'\nCheck each provider status above; failed feeds remain failed and are not replaced with sample data.'}catch(e){el('hubRoutineLog').textContent+='\nRoutine error: '+e.message}el('hubRoutineStatus').textContent='ACTIVE · '+mins+' MIN';};
+  run();routineTimer=setInterval(run,mins*60000);el('hubRoutineStatus').textContent='ACTIVE · '+mins+' MIN';
+ };
+ window.hubStopRoutine=function(){if(routineTimer){clearInterval(routineTimer);routineTimer=null}el('hubRoutineStatus').textContent='STOPPED';el('hubRoutineLog').textContent+='\nRoutine stopped by user (UTC): '+new Date().toISOString()};
+})();
 </script>
 </body></html>
